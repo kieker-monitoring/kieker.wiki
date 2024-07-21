@@ -61,3 +61,51 @@
 - Spring: Interceptors still don’t work for spring boot, because they don’t select the methods → Is there something missing?
 - There is a security vulnerability: https://kieker-monitoring.atlassian.net/browse/KIEKER-1982 
 - Duplicated publishing information necessary? https://kieker-monitoring.atlassian.net/jira/software/c/projects/KIEKER/issues/KIEKER-1979?
+
+# 2024-03-27
+- Spring web and Kieker seems to have some problem: 
+  * Check interceptors
+- Next meeting: 10. 4. 9:00
+
+# 2024-02-21
+- CI / CD: Jenkins is accesible again, move process to GH actions if manpower is available
+- Instrumentation technologies
+  * Buildtime instrumentation is also implemented currently → Compare performance and probably leave it as option in the code
+  * Meeting for paper at next Kieker dev meeting (either camera ready planning or QRS resubmission)
+- Disruptor: Not needed for current MooBench measurements, and it would require a bigger refactoring (creation of onXRecord for each record in WriterController); therefore, we don’t do it for now (even if it would reduce GC activity)
+- 1.15.5 release is required to have a stable version of Kieker that is compatible with Java 21 (currently, AspectJ is not compatible to Java 21)
+
+# 2024-02-14
+- MooBench memory leak: Based on analysis of heap dumps, it seems like the RotatingLogFilePoolHandler caused the problem: https://github.com/kieker-monitoring/kieker/blob/371a9095a1bc212dbd422afdf831197bd50794cf/monitoring/src/kieker/monitoring/writer/filesystem/RotatingLogFilePoolHandler.java#L85 (We have ~5000 files in the ArrayList)
+  * First solution: increase kieker.monitoring.writer.filesystem.FileWriter maxLogSize, maxEntriesInFile and decrease maxLogFiles for MooBench
+  * Long-term solution: Change default parameters in Kieker (currently, we have only 25 000 entries in one file, resulting in files of ~1.5 MB): https://github.com/kieker-monitoring/kieker/blob/371a9095a1bc212dbd422afdf831197bd50794cf/monitoring/src-resources/META-INF/kieker.monitoring.default.properties#L338
+- Overall architecture: Have one monitoring module with submodules monitoring-core and one module for each agent: monitoring-aspectj, monitoring-disl, monitoring-javassist, monitoring-bytebuddy
+  * Each agent should be provided as individual jar
+  * Only the required classes should be contained (no analysis classes)
+- Java 11 PR problem: Was caused by a deprecated test → Removed and try again
+- DiSL PR problem: Was caused by missing Kieker license header for DiSL → Changed and try again
+
+# 2024-01-24
+- MooBench
+  * Is https://github.com/kieker-monitoring/moobench/tree/main/continuous-integration still relevant (or is this replaced by the Jenkinsfile)?
+  * Would it make sense to migrate https://maui.se.informatik.uni-kiel.de/repo/moobench/ to github?
+
+# 2024-01-10
+- Java 21 support requires an AspectJ update 
+  * Hopefully, there is some way changing the classpath in the aspectj gradle plugin:
+  * Didn’t work in https://github.com/kieker-monitoring/moobench/actions/runs/7421185662/job/20194020069
+  * Somehow magically worked in https://github.com/kieker-monitoring/moobench/actions/runs/7424136205 - maybe the update to 1.9.20.1 was already sufficient for our featureset? (https://github.com/kieker-monitoring/kieker/pull/480)
+  * There was still a configuration error in `compileJarIntegrationTestJava`; wait for Jenkins build and than merge
+- Refactoring MooBench (https://github.com/kieker-monitoring/moobench/issues/9)
+  * Started and works basically for Kieker (except the Java 21 thing)
+  * Adapted for OpenTelemetry-java (is this good style? https://github.com/kieker-monitoring/moobench/blob/59f09ebecb9d908b7da93613107670dbaa8053e7/frameworks/OpenTelemetry-java/functions.sh#L45
+  * Kieker-python still needs adaption (copy OpenTelemetry-java style?)
+  * Do we want to continue inspectIT regular execution (since the website still has the roadmap for 2022…) → Leave it running, but remove it if problems occur
+  * Website still needs adaption → Currently failure due to unknown error; rerun on Jenkins started
+  * In general: Change to “Kieker-java-aspectj”, “Kieker-java-DiSL”, …? → Yes
+- Kieker usage for Micro-company (https://github.com/DaGeRe/micro-company/tree/kieker): How to fix logging issue?
+- TeeTime does not compile → We need GH actions like for Kieker: 
+  * Locally, when checking out Kieker, sometimes the error “Could not find teetime-3.1.0-test.jar (de.cau.cs.se.teetime:teetime:3.1.0).” occurs. Is there a solution / workaround for this?
+  * Ask Reiner: What is the rights situation with TeeTime? We need the rights to merge at least
+  * If there is no TeeTime organization anymore, it might make sense to fork the core TeeTime to the kieker organization and consider it as another Kieker project
+- Next meeting: 24.1. 10:00
