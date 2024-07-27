@@ -1,4 +1,14 @@
-# 2024-17-17
+# 2024-07-31
+- OpenTelemetry and inspectIT still don't show result after python fix: https://kieker-monitoring.atlassian.net/browse/KIEKER-1990
+- spring boot instrumentation with Kieker doesn't work
+  * When spring boot starts, no logging backend is present
+  * logback is included in Kieker in general: https://github.com/kieker-monitoring/kieker/blob/8819eb4db9beefa438b3d0c13a6ab944f35b73f1/common/build.gradle#L27
+  * Since the aspectj-jar is now a single jar again (without kieker analysis etc.), only the dependencies specified here are used, so no logback: https://github.com/kieker-monitoring/kieker/blob/8819eb4db9beefa438b3d0c13a6ab944f35b73f1/build.gradle#L49
+  * Is there any spring boot example still available (formerly http://demo.kieker-monitoring.net/ according to https://wilsonmar.github.io/spring-petclinic/)?
+- `_BuildScript_`-jacoco problem
+- State of release: ?
+
+# 2024-07-17
 - Release check for main fails: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-release-check/job/main/186/consoleFull
 	-> David has a look at it
 - Issue import to GitHub
