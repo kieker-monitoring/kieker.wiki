@@ -11,7 +11,7 @@
   * This was by now the main example for Java instrumentation: https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/java/Instrumentation-with-AspectJ.html
   * Does it make sense to update this at all? (Uses JMX, servlet interceptors and spring instrumentation, which all not core AspectJ) If yes, is there somebody who wants to do this?
 - ReadTheDocs contains references like http://api.kieker-monitoring.net/1.14/ (but api.kieker-monitoring.net does not exist anymore, and 1.14 is outdated)
-- Isn't https://kieker-monitoring.readthedocs.io/en/latest/getting-started/AspectJ-Instrumentation-Example.html and https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/java/Instrumentation-with-AspectJ.html de facto the same?
+- Wouldn't https://kieker-monitoring.readthedocs.io/en/latest/getting-started/AspectJ-Instrumentation-Example.html and https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/java/Instrumentation-with-AspectJ.html be de facto the same (since the getting started example already demonstrates how to use Kieker and AspectJ, and we shouldn't go to much into detail, since we shouldn't replicate the AspectJ docs)?
 
 # 2024-07-17
 - Release check for main fails: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-release-check/job/main/186/consoleFull
