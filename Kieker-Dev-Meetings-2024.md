@@ -5,6 +5,8 @@
   * logback is included in Kieker in general: https://github.com/kieker-monitoring/kieker/blob/8819eb4db9beefa438b3d0c13a6ab944f35b73f1/common/build.gradle#L27
   * Since the aspectj-jar is now a single jar again (without kieker analysis etc.), only the dependencies specified here are used, so no logback: https://github.com/kieker-monitoring/kieker/blob/8819eb4db9beefa438b3d0c13a6ab944f35b73f1/build.gradle#L49
   * Is there any spring boot example still available (formerly http://demo.kieker-monitoring.net/ according to https://wilsonmar.github.io/spring-petclinic/)?
+  * Suggestion: Add logback again to the AspectJ-jar, add a new example: https://github.com/kieker-monitoring/kieker/pull/597
+  * Problem: `curl` not in docker image
 - `_BuildScript_`-jacoco problem
 - State of release: ?
 - Java EE example is fully outdated: https://kieker-monitoring.readthedocs.io/en/latest/tutorials/Java-Servlet-Container-Example.html#tutorial-servlet-example (mentions Kieker 1.14, AspectJ 1.8.2, ...)
