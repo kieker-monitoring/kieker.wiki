@@ -1,19 +1,25 @@
 # 2024-07-31
 - OpenTelemetry and inspectIT still don't show result after python fix: https://kieker-monitoring.atlassian.net/browse/KIEKER-1990
+  * Shinhyung takes care of it
 - spring boot instrumentation with Kieker doesn't work
   * When spring boot starts, no logging backend is present
   * logback is included in Kieker in general: https://github.com/kieker-monitoring/kieker/blob/8819eb4db9beefa438b3d0c13a6ab944f35b73f1/common/build.gradle#L27
   * Since the aspectj-jar is now a single jar again (without kieker analysis etc.), only the dependencies specified here are used, so no logback: https://github.com/kieker-monitoring/kieker/blob/8819eb4db9beefa438b3d0c13a6ab944f35b73f1/build.gradle#L49
   * Is there any spring boot example still available (formerly http://demo.kieker-monitoring.net/ according to https://wilsonmar.github.io/spring-petclinic/)?
   * Suggestion: Add logback again to the AspectJ-jar, add a new example: https://github.com/kieker-monitoring/kieker/pull/597
-  * Problem: `curl` not in docker image
+  * Problem: `curl` not in docker image => Reiner updates it
 - `_BuildScript_`-jacoco problem
-- State of release: ?
+- State of release: No update currently => Wait for jacoco problem
 - Java EE example is fully outdated: https://kieker-monitoring.readthedocs.io/en/latest/tutorials/Java-Servlet-Container-Example.html#tutorial-servlet-example (mentions Kieker 1.14, AspectJ 1.8.2, ...)
   * This was by now the main example for Java instrumentation: https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/java/Instrumentation-with-AspectJ.html
   * Does it make sense to update this at all? (Uses JMX, servlet interceptors and spring instrumentation, which all not core AspectJ) If yes, is there somebody who wants to do this?
-- ReadTheDocs contains references like http://api.kieker-monitoring.net/1.14/ (but api.kieker-monitoring.net does not exist anymore, and 1.14 is outdated)
+  => Update after 2.0.0 release
+- ReadTheDocs contains references like http://api.kieker-monitoring.net/1.14/ (but api.kieker-monitoring.net does not exist anymore, and 1.14 is outdated) 
+  * First idea: Just replace .net by .org
+  * No access to .org site => Move to GH Pages (https://kieker-monitoring.atlassian.net/browse/KIEKER-1992)
 - Wouldn't https://kieker-monitoring.readthedocs.io/en/latest/getting-started/AspectJ-Instrumentation-Example.html and https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/java/Instrumentation-with-AspectJ.html be de facto the same (since the getting started example already demonstrates how to use Kieker and AspectJ, and we shouldn't go to much into detail, since we shouldn't replicate the AspectJ docs)?
+  * For the redundancy: Add link
+  * Discuss this with Reiner again
 
 # 2024-07-17
 - Release check for main fails: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-release-check/job/main/186/consoleFull
