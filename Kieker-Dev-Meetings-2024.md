@@ -1,3 +1,11 @@
+# 2024-08-07
+- _BuildScript_-jacoco problem
+- State of release
+- ReadTheDocs structure
+- Kieker python MooBench site fix
+- Question: flow vs. controlflow records: Has speed been examined? Can flow records be transformed into `ExecutionTrace`?
+- Question: Whats the replacement of `import kieker.model.repository.SystemModelRepository;`?
+
 # 2024-07-31
 - OpenTelemetry and inspectIT still don't show result after python fix: https://kieker-monitoring.atlassian.net/browse/KIEKER-1990
   * Shinhyung takes care of it
