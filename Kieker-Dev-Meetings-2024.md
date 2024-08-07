@@ -1,11 +1,17 @@
 # 2024-08-07
-- Orphan process problem
-- `_BuildScript_`-jacoco problem
-- State of release
-- ReadTheDocs structure
-- Kieker python MooBench site fix
-- Question: flow vs. controlflow records: Has speed been examined? Can flow records be transformed into `ExecutionTrace`?
-- Question: Whats the replacement of `import kieker.model.repository.SystemModelRepository;`?
+- Orphan process problem => Wait whether it occurs again
+- Credentials: David creates a KeePassXC file and shares it, and password for credentials file is shared differently
+- `_BuildScript_`-jacoco problem: Still outstanding
+- State of release: Nothing new, probably should merge `main` branch again
+- ReadTheDocs structure: Probably good topic for dev meeting
+- Kieker python MooBench site fix: Still ongoing (Shinhyung)
+- Move API to GH pages: Still ongoing (David), maybe its possible to keep the domains so no move necessary
+  - If possible: Also archive old organizations repos: https://github.com/kieker-monitoring-docker
+  - Access to ci@kieker-monitoring.net also necessary (Matthias)
+- Discuss next time
+  - Question: flow vs. controlflow records: Has speed been examined? Can flow records be transformed into `ExecutionTrace`?
+  - Question: Whats the replacement of `import kieker.model.repository.SystemModelRepository;`?
+- Next meeting: 21.8. 11:00
 
 # 2024-07-31
 - OpenTelemetry and inspectIT still don't show result after python fix: https://kieker-monitoring.atlassian.net/browse/KIEKER-1990
