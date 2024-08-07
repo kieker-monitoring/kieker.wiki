@@ -1,5 +1,5 @@
 # 2024-08-07
-- _BuildScript_-jacoco problem
+- `_BuildScript_`-jacoco problem
 - State of release
 - ReadTheDocs structure
 - Kieker python MooBench site fix
