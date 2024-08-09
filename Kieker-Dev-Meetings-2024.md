@@ -1,3 +1,13 @@
+# 2024-08-21
+- Flow vs. ControlFlow
+  - Flow records can be used to create execution traces
+  - Flow traces can work in areas with limited intrumentation
+  - Can work in before and after instrumentation, while control flow requires around advice in AspectJ
+  - Speed properties have not been examined
+- SystemModelRepository is the old Kieker architecture model that is used in the trace analysis tool. It is only used in that tool. There are two show stoppers for its removal.
+  - The new trace analysis tool is not working properly. If it does, the old can go.
+  - The new trace analysis tool also uses SystemModelRepository. It has to be ported to the kieker.analysis.architecture.repository.ModelRepository
+
 # 2024-08-07
 - Orphan process problem => Wait whether it occurs again
 - Credentials: David creates a KeePassXC file and shares it, and password for credentials file is shared differently
