@@ -3,10 +3,28 @@
   - Flow records can be used to create execution traces
   - Flow traces can work in areas with limited intrumentation
   - Can work in before and after instrumentation, while control flow requires around advice in AspectJ
-  - Speed properties have not been examined
-- SystemModelRepository is the old Kieker architecture model that is used in the trace analysis tool. It is only used in that tool. There are two show stoppers for its removal.
+  - Speed properties have not been examined => Idea for SSP 2025 / LTB 2025 (Comparison of Java / c with different record types?)
+  - Getting `ExecutionTrace` from flow records: Look at old trace analysis tool (or new trace analysis tool) 
+- `SystemModelRepository` is the old Kieker architecture model that is used in the trace analysis tool. It is only used in that tool. There are two show stoppers for its removal.
   - The new trace analysis tool is not working properly. If it does, the old can go.
   - The new trace analysis tool also uses SystemModelRepository. It has to be ported to the kieker.analysis.architecture.repository.ModelRepository
+  - Check again: Why is it necessary, can we remove it or maybe not deprecate it?
+- KeePassXC: Still task of David
+- `_BuildScript_`-jacoco problem: Still outstanding
+- State of release: Nothing new, probably should merge `main` branch again
+- Kieker OpenTelemetry + inspectIT MooBench site fix: Still ongoing (Shinhyung)
+- Move API to GH pages: Still ongoing (David)
+- Cloudprofiler + MooBench
+  - Works on Debian (for SSP paper)
+  - Dependencies (c libraries) need to be installed and detectable by cmake
+  - 2 Build process seperations: Root priviledge for package installation available, package names different on different distros
+- Since Kieker does not only monitoring: Rebranding to "Kieker observability" in discussion
+  - Kieker does logging, monitoring, distributed tracing (3 pillars of observability), and analysis
+  - Potentially write a tool paper for ICPE 2025
+  - New ocean DSL stuff in Kieker now, tools not really published
+- Kieker organization README draft existing: https://github.com/kieker-monitoring?view_as=member
+  - Add instrumentation-languages line, than ping Willi and publish
+- Next meeting: 4.9. 11:00
 
 # 2024-08-07
 - Orphan process problem => Wait whether it occurs again
