@@ -7,10 +7,10 @@
 - Keep track of dependabot gradle.properties
 - For PRs, currently do not update gradlew and have a separate PR for gradlew update (`_BuildScript_` problem)
 - Kieker release problem
-        * Jacoco doesn't work, Jenkins plugin hasn't been updated
-        * Jacoco gradle was updated to 0.8.11 from 0.8.6; according to Jenkins plugin page, 0.7.5 or newer is required (https://plugins.jenkins.io/jacoco/)
-        * Probably try 0.8.12 after the release
-        * Since we had a lot of updates, merge of main makes sense; done and waiting for results
+	* Jacoco doesn't work, Jenkins plugin hasn't been updated
+	* Jacoco gradle was updated to 0.8.11 from 0.8.6; according to Jenkins plugin page, 0.7.5 or newer is required (https://plugins.jenkins.io/jacoco/)
+	* Probably try 0.8.12 after the release
+	* Since we had a lot of updates, merge of main makes sense; done and waiting for results
 - 20.9. (Friday) 9:00
 
 # 2024-08-21
