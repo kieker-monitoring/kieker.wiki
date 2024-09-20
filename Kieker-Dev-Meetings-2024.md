@@ -5,7 +5,7 @@
 - Errors with Gradle 8.9
 	* [Replace javax by jakarta](https://kieker-monitoring.atlassian.net/browse/KIEKER-2002)
 - ExplorViz export: How to configure token id and secret (https://kieker-monitoring.atlassian.net/browse/KIEKER-2001)?
-	* Make another constructor that receives two ExplorViz credential strings
+	* Made another constructor that receives two ExplorViz credential strings.
 
 # 2024-09-04
 - TeaStore
