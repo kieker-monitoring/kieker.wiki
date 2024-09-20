@@ -1,5 +1,6 @@
 # 2024-09-20
 - 2.0.0 Release: How to handle the other module packaging?
+	* Fixed javadoc in Cassandra extension
 - ExplorViz export: How to configure token id and secret (https://kieker-monitoring.atlassian.net/browse/KIEKER-2001)?
 
 # 2024-09-04
