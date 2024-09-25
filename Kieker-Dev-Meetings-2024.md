@@ -3,6 +3,9 @@
 - uberjar:
        * Issue: https://kieker-monitoring.atlassian.net/browse/KIEKER-2003
        * Probably we need to split up analysis and carefully select dependencies in tools -> Bachelor thesis "Providing Minimal Distribution Artifacts in the Context of Observability Tools"
+- Cloudprofiler MooBench
+       * Currently problems having it running with `eclipse-temurin:17-jdk-alpine` (from https://github.com/kieker-monitoring/kieker-build/blob/main/temurin-jdk17/Dockerfile)
+       * Probably solution: Try `17-jdk-noble` -> Shinhyung tries, and if it works, David updates the kieker build image
 
 # 2024-09-20
 - 2.0.0 Release: How to handle the other module packaging?
