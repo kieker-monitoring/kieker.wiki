@@ -1,5 +1,6 @@
 # 2024-09-25
 - 2.0.0 Release:
+- uberjar:
 
 # 2024-09-20
 - 2.0.0 Release: How to handle the other module packaging?
