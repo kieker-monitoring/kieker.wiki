@@ -6,6 +6,7 @@
 - Cloudprofiler MooBench
 	* Currently problems having it running with `eclipse-temurin:17-jdk-alpine` (from https://github.com/kieker-monitoring/kieker-build/blob/main/temurin-jdk17/Dockerfile)
 	* Probably solution: Try `17-jdk-noble` -> Shinhyung tries, and if it works, David updates the kieker build image
+- Next meeting: 9th of October 10:00
 
 # 2024-09-20
 - 2.0.0 Release: How to handle the other module packaging?
