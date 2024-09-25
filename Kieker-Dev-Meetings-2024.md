@@ -1,6 +1,8 @@
 # 2024-09-25
 - 2.0.0 Release:
 - uberjar:
+       * Issue: https://kieker-monitoring.atlassian.net/browse/KIEKER-2003
+       * Probably we need to split up analysis and carefully select dependencies in tools -> Bachelor thesis "Providing Minimal Distribution Artifacts in the Context of Observability Tools"
 
 # 2024-09-20
 - 2.0.0 Release: How to handle the other module packaging?
