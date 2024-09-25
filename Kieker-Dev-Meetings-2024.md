@@ -1,4 +1,7 @@
 # 2024-09-20
+- 2.0.0 Release:
+
+# 2024-09-20
 - 2.0.0 Release: How to handle the other module packaging?
 	* Fixed javadoc in Cassandra extension
 	* Disabled failOnError
