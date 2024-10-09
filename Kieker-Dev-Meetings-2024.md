@@ -1,4 +1,6 @@
 # 2024-10-09
+- KIEKER-1991:
+	* [AspectLegacy (Visual Basic 6) Developer Guide](https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/vb/Instrumenting-Visual-Basic-Developer-Guide.html) tries to use resources from broken URLs such as [Ex1](https://build.se.informatik.uni-kiel.de/DynaMod-tools/trac/attachment/wiki/dynamod.aspectlegacy/DeveloperGuide/weaver_core_packages.png) and alternative resources seem not available.
 
 # 2024-09-25
 - 2.0.0 Release:
