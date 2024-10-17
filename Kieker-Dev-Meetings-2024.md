@@ -1,10 +1,18 @@
 # 2024-10-17
+- Shinhyung: Upload HISTORY, binaries etc. for 2.0.0 release on GitHub
 - PRs for version updates fail due to timeouts: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-656/3/console 
    * Can we increase the timeouts?
+   => Instead set dependabot do taily
    * Is there room for speed up of the tests?
 - Kieker Release 2.0.1
    * Publish current main (some version updates)?
    * Is there a trick to generate release notes from the PRs?
+   => Try creating the tag before the release after outstanding PRs are merged
+- KIEKER-1991: Remove old documentation -> Shinhyung takes care of it
+- Future research idea: Add java parsers to ocean dsl tools
+   * Replication package: https://git.se.informatik.uni-kiel.de/oceandsl/esm-architecture-analysis-replication-package (for fortran)
+   * Would need a Java parser (potential Bachelor thesis?)
+- KIEKER-2004: Changed terminology merged to main
 
 # 2024-10-09
 - KIEKER-1991:
