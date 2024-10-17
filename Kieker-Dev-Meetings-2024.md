@@ -2,7 +2,9 @@
 - PRs for version updates fail due to timeouts: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-656/3/console 
    * Can we increase the timeouts?
    * Is there room for speed up of the tests?
-- Kieker Release 2.0.1?
+- Kieker Release 2.0.1
+   * Publish current main (some version updates)?
+   * Is there a trick to generate release notes from the PRs?
 
 # 2024-10-09
 - KIEKER-1991:
