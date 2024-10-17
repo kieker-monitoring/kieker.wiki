@@ -1,5 +1,7 @@
 # 2024-10-17
-- PRs for version updates fail due to timeouts: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-656/3/console -> Can we increase the timeouts?
+- PRs for version updates fail due to timeouts: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-656/3/console 
+   * Can we increase the timeouts?
+   * Is there room for speed up of the tests?
 - Kieker Release 2.0.1?
 
 # 2024-10-09
