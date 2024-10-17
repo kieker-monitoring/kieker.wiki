@@ -1,3 +1,7 @@
+# 2024-10-17
+- PRs for version updates fail due to timeouts: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-656/3/console -> Can we increase the timeouts?
+- Kieker Release 2.0.1?
+
 # 2024-10-09
 - KIEKER-1991:
 	* [AspectLegacy (Visual Basic 6) Developer Guide](https://kieker-monitoring.readthedocs.io/en/latest/instrumenting-software/vb/Instrumenting-Visual-Basic-Developer-Guide.html) tries to use resources from broken URLs such as [Ex1](https://build.se.informatik.uni-kiel.de/DynaMod-tools/trac/attachment/wiki/dynamod.aspectlegacy/DeveloperGuide/weaver_core_packages.png) and alternative resources seem not available.
