@@ -12,3 +12,4 @@ The size of the Kieker release binary has increased from 650MB to 2.4GB. It requ
 Creating a LinkedIn group such as [SIG Software Performance and Monitoring](https://www.linkedin.com/groups/7418706/) could help increase Kieker's visibility to academia and industry.
 
 ## More items
+- Optionally: Use nexus staging plugin hands-on: https://github.com/Codearte/gradle-nexus-staging-plugin/#multi-project-build
