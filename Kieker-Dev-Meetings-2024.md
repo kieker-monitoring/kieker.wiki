@@ -1,3 +1,6 @@
+# 2024-10-30
+- TBD
+
 # 2024-10-17
 - Shinhyung: Upload HISTORY, binaries etc. for 2.0.0 release on GitHub
 - PRs for version updates fail due to timeouts: https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-656/3/console 
