@@ -1,5 +1,11 @@
 # 2024-10-30
-- TBD
+- Kubernetes TeaStore Kieker demo is nearly done
+- MooBench Cloudprofiler PR is nearly done
+- Tools refactoring: Move dependencies as late as possible
+- Size of distribution
+   * No easy way to increase compression
+   * Doesn't really make sense to have zip in .tar.gz
+   => Look at it during the dev meeting in Linz
 
 # 2024-10-17
 - Shinhyung: Upload HISTORY, binaries etc. for 2.0.0 release on GitHub
