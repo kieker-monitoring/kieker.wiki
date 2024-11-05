@@ -4,6 +4,8 @@ We collect discussion items as the following list for Kieker Developers Meeting 
 
 ## Kieker Observability Framework tool paper for ICPE 2025
 Shinhyung will create a template on Overleaf. This submission targets the [Tool Artifact track](https://icpe2025.spec.org/tracks-and-submissions/artifact-evaluation-track/).
+- Main topic: Observability foundations and whether Kieker fullfils them
+- OceanDSL tools for architecture recovery and identification of interfaces
 
 ## Stakeholder analysis
 
