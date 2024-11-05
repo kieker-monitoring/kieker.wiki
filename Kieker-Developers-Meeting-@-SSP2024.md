@@ -77,6 +77,10 @@ We should generate the following two bundles:
   - pypi for Python (different repo)
   - Github for C and Fortran (different repo)
 
+## Examples
+
+
+
 ## Documentation
 
 We should discuss about the overall structure of the documentation.
