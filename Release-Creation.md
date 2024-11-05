@@ -34,7 +34,7 @@ Check if the generated unit tests are available for all records of previous rele
 * Create a branch for the release: `git checkout -b $VERSION-RC`
 * Set the final release version number
    * In the gradle.properties file: `kiekerVersion = $VERSION`
-   * In `bin/dev/assemble-tools.sh`
+   * In `bin/dev/assemble-tools.sh` (and the other shell files in the same folder)
 * Manually modify the following files: CITATION.cff, codemeta.json
 * Update the copyright year tags in the source files by
    * Adjusting the year in the `updateLicenseHeaderYear` task
@@ -43,55 +43,6 @@ Check if the generated unit tests are available for all records of previous rele
 * Execute a build to update version strings etc.: `./gradlew clean distribute -x check -x test`
 * Commit the changes
 * Push the branch: `git push -u origin $VERSION`
-
-# Quality Assurance and Release Process
-
-* Make sure that all stages for the branch passed and make sure that also all stages are executed (including the complete check scripts — usually only the case for pull requests)
-* After a successful build, download the release archives from https://build.se.informatik.uni-kiel.de/jenkins/job/kieker-monitoring/job/kieker/job/$VERSION/
-
-## 1. Test the source release
-
-Extract source release archive to a tmp directory
-
-    Manually inspect contents. Unfortunately, it's hard to give guidelines here. One goal is to look for contents (files, directories) that do not belong into the archive (e.g., tmp folders,).
-    Test Eclipse import as Gradle project (only complete project; not needed/working for every example)
-    Test build:
-
-    ./gradlew clean build -x check -x test distribute
-
-    Execute all JUnit tests from within Eclipse (this may reveal missing runtime dependencies in Eclipse (.classpath file))
-
-## 2. Test the binary release
-
-Extract binary release archive to a tmp directory
-
-    Manually inspect contents. Unfortunately, it's hard to give guidelines here. One goal is to look for contents (files, directories) that do not belong into the archive (e.g., tmp folders,).
-    Test [tools](https://kieker-monitoring.readthedocs.io/en/latest/kieker-tools/Kieker-Tools.html) --- Linux & Windows
-    Execute user guide examples:
-        bookstore-application
-
-        ./gradlew run
-
-        manual-instrumentation
-
-        ./gradlew runMonitoring
-        ./gradlew runAnalysis -Danalysis.directory=<DIR>
-
-        ch3-4--custom-components
-
-        ./gradlew runMonitoringAndAnalysis
-
-        ch5--trace-monitoring-aspectj
-
-        ./gradlew runExampleOperationExecution
-        ./gradlew runExampleFlowEvents
-
-        appendix-JMS -- see instructions in user guide appendix
-        appendix-AMQP -- see instructions in user guide appendix
-        appendix-Sigar -- see instructions in user guide appendix
-        JavaEEServletContainerExample -- see instructions in user guide appendix
-        Demo (also included in JavaEEServletContainerExample)
-    Execute the other examples
 
 ## 3. Download all release files
 
