@@ -41,6 +41,22 @@ tar -cvzpf oceandsl-tools.tgz oceandsl-tools
 
 In general we should discuss about what we want with the binary packages. Some where created for students or for specific tutorials, but I think things are very different now, as we have proper documentation. We need to rethink bundles as a whole. And maybe they should be generated after the Kieker release, as they are products.
 
+## Documentation
+
+We should discuss about the overall structure of the documentation. I would suggest to ask first who are our stakeholders?
+- Students
+  - Using it in lectures (what for?)
+- Researcher
+  - Replicating research
+  - Architecture analysis
+  - Performance analysis
+  - Tool development
+  - Instrumenting software
+- Industry
+  - Performance engineering
+  - Quality engineering
+  - Experimentation
+
 ## Community Outreach
 Creating a LinkedIn group such as [SIG Software Performance and Monitoring](https://www.linkedin.com/groups/7418706/) could help increase Kieker's visibility to academia and industry.
 
