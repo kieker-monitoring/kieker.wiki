@@ -1,3 +1,8 @@
+# Next
+- What to do with the api repo: https://github.com/kieker-monitoring/api ?
+- What to do about the pages like https://kieker-monitoring.net/download/ and https://kieker-monitoring.net/download/nightly-builds/ (currently, updates after every release would be necessary)
+- 
+
 # 2024-10-30
 - Kubernetes TeaStore Kieker demo is nearly done
 - MooBench Cloudprofiler PR is nearly done
