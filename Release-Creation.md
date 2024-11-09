@@ -87,21 +87,10 @@ Check if the generated unit tests are available for all records of previous rele
 
 ## 5. Upload to Maven repository
 
-    Prepare artifacts
-        Create kieker-<version>.pom, e.g., from local repo, e.g., ~/.m2/repository/net/kieker-monitoring/kieker/1.15/kieker-1.15.pom
-        Sign files with
-            for f in *; do gpg -u 8E97E26A -ab $f; done
-        Resulting set of files:
-
-            kieker-1.13-aspectj.jar kieker-1.13-emf.jar kieker-1.13.jar kieker-1.13-javadoc.jar kieker-1.13.pom kieker-1.13-sources.jar
-            kieker-1.13-aspectj.jar.asc kieker-1.13-emf.jar.asc kieker-1.13.jar.asc kieker-1.13-javadoc.jar.asc kieker-1.13.pom.asc kieker-1.13-sources.jar.asc
-    Publish release in Staging Repository (see also  8a. Release It (Sonatype User Guide) )
-        Login to  https://oss.sonatype.org/index.html#stagingRepositories (with  Sonatype JIRA credentials)
-        Select Staging upload → Artifact(s) with POM
-        Upload the files from above including the .asc files (note that Sonatype does not ask for it here but will complain later in the staging repository)
-        Select Staging repositories and filter by netkieker and you should see the repository with status open (last time, it was closed already)
-        Inspect the files.
-        If everything's fine, trigger the "Release" operation. Note that this step is irreversible (i.e., a file once published at Maven Central cannot be replaced)!
+- The artifacts should be uploaded to Sonatype in the staging area (check whether the last Jenkins job was successful)
+- Login to https://oss.sonatype.org/index.html#stagingRepositories (with  Sonatype JIRA credentials)
+- Go to the staging repositories and check whether everything is alright (the process can still be stopped here; if you release it, that irreversible)
+- Close the repository, wait for a few minutes, and afterwards release the repository
 
 # 6. Announce Release
 
@@ -131,33 +120,30 @@ Check if the generated unit tests are available for all records of previous rele
 
     Send release to SPEC RG release manager for publication at  http://research.spec.org/tools.html
 
-Post Release
+# 8. Post Release
 
-    Create a tag for 1.13 (for instance, with gitg)
-    Create a branch from the release branch to merge the changes back to master
-    (1.13)*$ git checkout -b 1.13-back-to-master
-    Update version number in the gradle.properties file (remember to include -SNAPSHOT!)
-    Execute $ ./gradlew clean build -x check -x test to update version strings
-    Update version number in the Eclipse settings (@since tag) .settings/org.eclipse.jdt.ui.prefs
-    Commit the changes and push
-    $ git commit -am "merging release branch back to master"
-    $ git push origin 1.13-back-to-master
-    Create a pull request on GitHub to the master branch
-    Wait for the checks of the pull request to be successful
-    Delete local and remote branch 1.9
-
+- Create a tag for $VERSION (for instance, `git tag $VERSION && git push origin $VERSION`)
+- Create a branch from the release branch to merge the changes back to `main`: `git checkout -b $VERSION-back-to-main`
+- Update version number in the gradle.properties file (remember to include -SNAPSHOT!)
+- Execute `./gradlew clean build -x check -x test` to update version strings
+- Update version number in the Eclipse settings (@since tag) `.settings/org.eclipse.jdt.ui.prefs`
+- Commit the changes and push
+- `git commit -am "merging release branch back to main"`
+- `git push origin $VERSION-back-to-main`
+- Create a pull request on GitHub to the `main` branch
+- Wait for the checks of the pull request to be successful
+- Delete local and remote branch $VERSION 
+```
        git branch -d 1.9
        git push origin --delete 1.9
-
-    Push tag git push origin 1.9
-    Update version numbers on http://kieker-monitoring.net/download/nightly/
-    Update version number in https://build.se.informatik.uni-kiel.de/jenkins/job/kieker-nightly-benchmark/configure
-    Run Eclipse function to scan record API and generate test classes
+```
+- Update version numbers on http://kieker-monitoring.net/download/nightly/
+- Run Eclipse function to scan record API and generate test classes
         The tool is available in [gitlab@build.se.informatik.uni-kiel.de](mailto:gitlab@build.se.informatik.uni-kiel.de):kieker/utility.git
         import [de.cau.cs.se](http://de.cau.cs.se/).kieker.record.analyser
-    Run tests
-    On errors determine cause and create tickets
+- Run tests
+- On errors determine cause and create tickets
 
 # 9. Initial Actions for Next Version
 
-* Create ticket to remove artifacts marked with @deprecated (to be removed in X.YZ)
+* Create ticket to remove artifacts marked with @deprecated (to be removed in X.YZ) **iff the next release is a major release**
