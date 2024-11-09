@@ -143,6 +143,7 @@ Check if the generated unit tests are available for all records of previous rele
         import [de.cau.cs.se](http://de.cau.cs.se/).kieker.record.analyser
 - Run tests
 - On errors determine cause and create tickets
+- Update the version in https://github.com/kieker-monitoring/moobench/blob/main/frameworks/Kieker-java/config.rc
 
 # 9. Initial Actions for Next Version
 
