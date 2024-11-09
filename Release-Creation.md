@@ -2,15 +2,6 @@
 
 In the remaining document the version number is represented by $VERSION and the previous version with $PREVIOUS.
 
-* Determine version number for the new release.
-* Have the Eclipse API scan utility present in your Eclipse IDE
-   * Available in [gitlab@build.se.informatik.uni-kiel.de](mailto:gitlab@build.se.informatik.uni-kiel.de):kieker/utility.git
-   * Import project [de.cau.cs.se](http://de.cau.cs.se/).kieker.record.analyser
-   * Build the project
-   * Start an Eclipse instance with the analyser
-   * Import the Kieker projects
-   * Note that you can also export the project and install it in your normal Eclipse installation.
-
 # Preparation
 ## 1. Prepare unit tests
 
@@ -53,37 +44,12 @@ Check if the generated unit tests are available for all records of previous rele
         Mac md5 * > md5sums.txt
     Compare MD5 sums with the files on Jenkins!
 
-## 4. Publish release files
-## 4.1 Sourceforge [?deprecated?]
+## 4. Publish release files on GitHub
 
- https://sourceforge.net/apps/trac/sourceforge/wiki/Release%20files%20for%20download#Createoreditarelease
-
-    Easiest way: Via scp (command line or ui like filezilla)
-
-    scp file.zip SFUSER@frs.sourceforge.net:/home/frs/project/kieker
-
-    Alternatively: Uploads via the File browser.
-        /
-            kieker-<version>_binaries.zip|tar.gz
-            kieker-<version>_sources.zip|tar.gz
-            kieker-userguide.pdf (e.g., extracted from zip)
-            README (copy of HISTORY)
-        /javadoc/
-            kieker-<version>-javadoc.jar
-        Check MD5 sums! (takes a while to become available on SF)
-        Set kieker-<version>_binaries.zip as default artifact for all platforms
-
-## 4.2 GitHub
-
-    Create a release
-    Select to create a new tag and select the branch
-    Release name is "Kieker <version>"
-    Upload files:
-
-[Development > Release Creation > image2022-3-18_22-32-55.png]
-## 4.3 Web site (API)
-
-    Publish API (Javadoc) in https://github.com/kieker-monitoring/api
+- Create a release
+- Select to create a new tag and select the branch
+- Release name is "Kieker <version>"
+- Upload files: HISTORY, binaries, javadoc, README.md
 
 ## 5. Upload to Maven repository
 
@@ -98,7 +64,6 @@ Check if the generated unit tests are available for all records of previous rele
         http://kieker-monitoring.net/download/
         http://kieker-monitoring.net/download/nightly/
         http://kieker-monitoring.net/release-notes/ (copy contents from GitHub releases page because the formatting is correctly transferred)
-        Upload user guide to  http://eprints.uni-kiel.de/16537/ and move to top position in list (arrows)
         http://kieker-monitoring.net/documentation/
         Jira
             Close Release
@@ -138,11 +103,7 @@ Check if the generated unit tests are available for all records of previous rele
        git push origin --delete 1.9
 ```
 - Update version numbers on http://kieker-monitoring.net/download/nightly/
-- Run Eclipse function to scan record API and generate test classes
-        The tool is available in [gitlab@build.se.informatik.uni-kiel.de](mailto:gitlab@build.se.informatik.uni-kiel.de):kieker/utility.git
-        import [de.cau.cs.se](http://de.cau.cs.se/).kieker.record.analyser
-- Run tests
-- On errors determine cause and create tickets
+- Run tests, on errors determine cause and create tickets
 - Update the version in https://github.com/kieker-monitoring/moobench/blob/main/frameworks/Kieker-java/config.rc
 
 # 9. Initial Actions for Next Version
