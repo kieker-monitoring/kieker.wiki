@@ -3,6 +3,12 @@
 - What to do about the pages like https://kieker-monitoring.net/download/ and https://kieker-monitoring.net/download/nightly-builds/ (currently, updates after every release would be necessary)
 - 
 
+# 2024-11-19
+- ICPE tool paper: Shinhyung coordinates
+- ICPE LTB benchmarking paper: David coordinates
+  * Call is online: https://ltb2025.github.io/
+  * Deadline is on 20.1.2025, but David is on vacation -> Need to finish on 16th
+
 # 2024-10-30
 - Kubernetes TeaStore Kieker demo is nearly done
 - MooBench Cloudprofiler PR is nearly done
