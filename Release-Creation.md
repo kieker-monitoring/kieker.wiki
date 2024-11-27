@@ -66,6 +66,7 @@ Check if the generated unit tests are available for all records of previous rele
    - https://kieker-monitoring.net/download/nightly-builds/ 
    - http://kieker-monitoring.net/release-notes/
    - Create post on Twittter
+   - Create post in group: https://www.linkedin.com/groups/14556180/
    - Create news post on  Kieker web site. Template:
 
     Title: Kieker <VERSION> released
