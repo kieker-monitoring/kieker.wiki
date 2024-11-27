@@ -5,7 +5,8 @@
 - Archiving old (& still open) issues such as [KIEKER-1157](https://github.com/kieker-monitoring/kieker/issues/2828)
   - GitHub Issues provides ``Close as not planned''.
 - https://kieker-monitoring.net/performance-benchmarks/ -> Removing Text Writer performance? (not relevant anymore)
-- TeaStore to OpenTelemetry exports demo replication package (by Shinhyung for the ICPE tool paper)
+- TeaStore to OpenTelemetry exports demo replication package
+  - E.g., docker-compose yaml that runs directly on Docker Desktop (by Shinhyung for the ICPE tool paper)
 
 # 2024-11-27
 - Paper status
