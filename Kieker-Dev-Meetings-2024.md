@@ -3,6 +3,14 @@
 - What to do about the pages like https://kieker-monitoring.net/download/ and https://kieker-monitoring.net/download/nightly-builds/ (currently, updates after every release would be necessary)
 - New issue style: https://github.com/kieker-monitoring/kieker/issues/2845 ?
 
+# 2024-11-27
+- Paper status
+- Update trace analysis
+- Ticket transition
+  - Should we store the XML logs somewhere?
+  - Should be publish our version of the Jira to GitHub migrator?
+- Incorporating new features (OpenTelemetry etc.)
+
 # 2024-11-19
 - ICPE tool paper: Shinhyung coordinates
 - ICPE LTB benchmarking paper: David coordinates
