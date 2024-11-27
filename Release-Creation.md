@@ -31,6 +31,7 @@ Check if the generated unit tests are available for all records of previous rele
    * Adjusting the year in the `updateLicenseHeaderYear` task
    * `./gradlew updateLicenseHeaderYear`
 * Modify the `HISTORY` file
+* Modify the `documentation/quick-start-guide.rst` file: Update the version number
 * Execute a build to update version strings etc.: `./gradlew clean distribute -x check -x test`
 * Commit the changes
 * Push the branch: `git push -u origin $VERSION`
@@ -60,18 +61,12 @@ Check if the generated unit tests are available for all records of previous rele
 
 # 6. Announce Release
 
-    Update web site (Sometimes easiest to search/replace in a separate editor):
-        http://kieker-monitoring.net/download/
-        http://kieker-monitoring.net/download/nightly/
-        http://kieker-monitoring.net/release-notes/ (copy contents from GitHub releases page because the formatting is correctly transferred)
-        http://kieker-monitoring.net/documentation/
-        Jira
-            Close Release
-            Create version(s) and date(s) for new release(s)
-        Update Kieker calendar (if new release dates added)
-        http://kieker-monitoring.net/documentation/quickstart-guide/ (+ Eclipse version)
-    Create post on Twittter
-    Create news post on  Kieker web site. Template:
+- Update web site (Sometimes easiest to search/replace in a separate editor):
+   - http://kieker-monitoring.net/download/
+   - https://kieker-monitoring.net/download/nightly-builds/ 
+   - http://kieker-monitoring.net/release-notes/
+   - Create post on Twittter
+   - Create news post on  Kieker web site. Template:
 
     Title: Kieker <VERSION> released
     Body:  
