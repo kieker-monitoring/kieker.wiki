@@ -3,6 +3,7 @@
 - What to do about the pages like https://kieker-monitoring.net/download/ and https://kieker-monitoring.net/download/nightly-builds/ (currently, updates after every release would be necessary)
 - New issue style: https://github.com/kieker-monitoring/kieker/issues/2845 ?
 - https://kieker-monitoring.net/performance-benchmarks/ -> Removing Text Writer performance? (not relevant anymore)
+- TeaStore to OpenTelemetry exports demo replication package (by Shinhyung for the ICPE tool paper)
 
 # 2024-11-27
 - Paper status
