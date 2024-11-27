@@ -1,20 +1,21 @@
 # Next
 - What to do with the api repo: https://github.com/kieker-monitoring/api ?
-- What to do about the pages like https://kieker-monitoring.net/download/ and https://kieker-monitoring.net/download/nightly-builds/ (currently, updates after every release would be necessary)
-- New issue style: https://github.com/kieker-monitoring/kieker/issues/2845 ?
+- What to do about the pages like https://kieker-monitoring.net/download/ and (currently, updates after every release would be necessary)
 - Archiving old (& still open) issues such as [KIEKER-1157](https://github.com/kieker-monitoring/kieker/issues/2828)
   - GitHub Issues provides ``Close as not planned''.
-- https://kieker-monitoring.net/performance-benchmarks/ -> Removing Text Writer performance? (not relevant anymore)
-- TeaStore to OpenTelemetry exports demo replication package
-  - E.g., docker-compose yaml that runs directly on Docker Desktop (by Shinhyung for the ICPE tool paper)
+- Incorporating new features (OpenTelemetry etc.)
 
 # 2024-11-27
+- New issue style: https://github.com/kieker-monitoring/kieker/issues/2845 ? -> Done
 - Paper status
-- Update trace analysis
+   - Tool paper: TeaStore to OpenTelemetry exports demo replication package (e.g., docker-compose yaml that runs directly on Docker Desktop (by Shinhyung for the ICPE tool paper)
+- Update trace analysis -> Ticket created: https://github.com/kieker-monitoring/kieker/issues/2850
 - Ticket transition
-  - Should we store the XML logs somewhere?
-  - Should be publish our version of the Jira to GitHub migrator?
-- Incorporating new features (OpenTelemetry etc.)
+  - Should we store the XML logs somewhere? Yes @rju
+  - Should be publish our version of the Jira to GitHub migrator? Yes @rju
+- https://kieker-monitoring.net/performance-benchmarks/ -> Removing Text Writer performance? (not relevant anymore) -> Yes, Text File (Kieker) and Logging (OpenTelemetry) should no longer be displayed
+- Updated: https://kieker-monitoring.net/download/nightly-builds/ 
+
 
 # 2024-11-19
 - ICPE tool paper: Shinhyung coordinates
