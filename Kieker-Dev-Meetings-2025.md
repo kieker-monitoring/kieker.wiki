@@ -18,3 +18,4 @@
   * docker compose works, gist translation into gradle is ongoing
   * Alternative: use one big docker compose instead of starting stuff via gradle
 - [PR-2867](https://github.com/kieker-monitoring/kieker/pull/2867): Adapting to the new Coverage plugin. We don't see the build folder files, making debugging hard.
+- Next meeting: 21st of January
