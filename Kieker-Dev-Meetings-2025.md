@@ -4,6 +4,20 @@
 - Archiving old (& still open) issues such as [KIEKER-1157](https://github.com/kieker-monitoring/kieker/issues/2828)
   - GitHub Issues provides ``Close as not planned''.
 - Incorporating new features (OpenTelemetry etc.)
+- Redundancy issue when packaging Kieker
+
+# 2025-01-21
+- MooBench: There was a failure for two weeks, hopefully fixed now: https://github.com/kieker-monitoring/moobench/pull/23
+- Scouter is now supported by MooBench: https://github.com/kieker-monitoring/moobench/pull/22
+- "Forking" records in TeeTime: Use `Distributor`
+- Next steps
+  * MooBench: Shinhyung adds new agents
+  * MooBench: Marcel will integrate Skywalking, David will integrate Dynatrace OneAgent 
+  * Kieker: Coverage plugin still fails for some reason (https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-2867/40), Shinhyung has a look at it
+  * Improve performance of otel transformer: Switch log level to trace
+- Benchmarking tracing tools paper: Try to aim for SERA (21.2.) https://acisinternational.org/conferences/sera-2025/ (at least the deadline)
+- Next meeting: 5.2. 17:00
+
 
 # 2025-01-07
 - LTB paper
