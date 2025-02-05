@@ -9,11 +9,10 @@
 # 2025-02-05
 - Kieker tool paper: Finished, wait for reviews 
 - Comparison paper 
-- Easeagent: Shinhyung works on it
-- Kieker tool paper: Finished, wait for reviews 
-- Comparison paper 
 - Easeagent: Shinhyung works on it 
 - Scouter: Go with 1. No Instrumentation, 2. Instrumentation and Profiling, and 3. Disabled Profiling
+- Replicating MooBench performance differences from [cf3c08deaa93667e8b4d7c8a4dbff87f036560d0](https://github.com/kieker-monitoring/moobench/actions/runs/12696793505/job/35391618006) to [59d51e3b0aa10eab56d8c047cdc0314d30512741](https://github.com/kieker-monitoring/moobench/actions/runs/12709758294/job/35429417427).
+- 
 
 # 2025-01-21
 - MooBench: There was a failure for two weeks, hopefully fixed now: https://github.com/kieker-monitoring/moobench/pull/23
