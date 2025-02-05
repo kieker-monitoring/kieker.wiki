@@ -7,6 +7,13 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-02-05
+- Kieker tool paper: Finished, wait for reviews 
+- Comparison paper 
+- Easeagent: Shinhyung works on it
+- Kieker tool paper: Finished, wait for reviews 
+- Comparison paper 
+- Easeagent: Shinhyung works on it 
+- Scouter: Go with 1. No Instrumentation, 2. Instrumentation and Profiling, and 3. Disabled Profiling
 
 # 2025-01-21
 - MooBench: There was a failure for two weeks, hopefully fixed now: https://github.com/kieker-monitoring/moobench/pull/23
