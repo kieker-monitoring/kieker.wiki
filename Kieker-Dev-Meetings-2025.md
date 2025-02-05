@@ -1,0 +1,37 @@
+# Next
+- What to do with the api repo: https://github.com/kieker-monitoring/api ?
+- What to do about the pages like https://kieker-monitoring.net/download/ and (currently, updates after every release would be necessary)
+- Archiving old (& still open) issues such as [KIEKER-1157](https://github.com/kieker-monitoring/kieker/issues/2828)
+  - GitHub Issues provides ``Close as not planned''.
+- Incorporating new features (OpenTelemetry etc.)
+- Redundancy issue when packaging Kieker
+
+# 2025-02-05
+
+# 2025-01-21
+- MooBench: There was a failure for two weeks, hopefully fixed now: https://github.com/kieker-monitoring/moobench/pull/23
+- Scouter is now supported by MooBench: https://github.com/kieker-monitoring/moobench/pull/22
+- "Forking" records in TeeTime: Use `Distributor`
+- Next steps
+  * MooBench: Shinhyung adds new agents
+  * MooBench: Marcel will integrate Skywalking, David will integrate Dynatrace OneAgent 
+  * Kieker: Coverage plugin still fails for some reason (https://build.se.informatik.uni-kiel.de/view/Kieker/job/kieker-dev/view/change-requests/job/PR-2867/40), Shinhyung has a look at it
+  * Improve performance of otel transformer: Switch log level to trace
+- Benchmarking tracing tools paper: Try to aim for SERA (21.2.) https://acisinternational.org/conferences/sera-2025/ (at least the deadline)
+- Next meeting: 5.2. 17:00
+
+
+# 2025-01-07
+- LTB paper
+  * Quickstart of pinpoint is not working out of the box, debugging is hopefully finished soon: https://github.com/pinpoint-apm/pinpoint/issues/11880
+  * Marcel got started on Scouter: https://github.com/kieker-monitoring/moobench/pull/19
+  * Finished technology: ElasticAPM
+  * Fully open technologies: EaseAgent, Myperf4j, Dynatrace OneAgent, Skywalking
+- MooBench issue: Benchmarking in forks is not possible, since the fork does not have the right to push to gh-pages: https://github.com/kieker-monitoring/moobench/issues/20
+  * Solution for now: Kieker orga members can just use the main repo
+  * Long-term: we need to configure benchmark execution in a way so its only done in the main repo (and forks can still run the execution checks)
+- Kieker tool paper
+  * docker compose works, gist translation into gradle is ongoing
+  * Alternative: use one big docker compose instead of starting stuff via gradle
+- [PR-2867](https://github.com/kieker-monitoring/kieker/pull/2867): Adapting to the new Coverage plugin. We don't see the build folder files, making debugging hard.
+- Next meeting: 21st of January
