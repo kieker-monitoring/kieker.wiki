@@ -6,6 +6,8 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-02-19
+- SustainKieker Hackathon
 # 2025-02-05
 - Kieker tool paper: Finished, wait for reviews 
 - Comparison paper (candidate venues: [SNPD2025](https://acisinternational.org/conferences/snpd-2025-summeri/), [QRS2025](https://qrs25.techconf.org/))
