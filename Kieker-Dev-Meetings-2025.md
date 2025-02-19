@@ -8,7 +8,9 @@
 
 # 2025-02-19
 - SustainKieker Hackathon demonstration (failed on a new laptop. looking into it)
--
+- Fix logging backend for the Kieker agent
+- Organize documentation for the Kieker tools ([[GH-6] Restructure Tool Documentation](https://github.com/kieker-monitoring/kieker/issues/2875))
+
 # 2025-02-05
 - Kieker tool paper: Finished, wait for reviews 
 - Comparison paper (candidate venues: [SNPD2025](https://acisinternational.org/conferences/snpd-2025-summeri/), [QRS2025](https://qrs25.techconf.org/))
