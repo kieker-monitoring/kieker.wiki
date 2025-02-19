@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-02-19
-- SustainKieker Hackathon
+- SustainKieker Hackathon demonstration (failed on a new laptop. looking into it)
 -
 # 2025-02-05
 - Kieker tool paper: Finished, wait for reviews 
