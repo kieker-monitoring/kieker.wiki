@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-03-04
-- Pinpoint & Skywalking
+- Pinpoint, Skywalking, Scouter mostly done. Marcel can have a look at MyPerf4j.
 - archive.apache.org
 - Submit MooBench paper & also to SPEC RG repository
 
