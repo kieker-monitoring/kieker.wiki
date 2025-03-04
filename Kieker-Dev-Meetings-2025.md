@@ -7,7 +7,9 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-03-04
-- .
+- Pinpoint & Skywalking
+- archive.apache.org
+- Submit MooBench paper & also to SPEC RG repository
 
 # 2025-02-19
 - SustainKieker Hackathon demonstration (failed on a new laptop. looking into it)
