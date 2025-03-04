@@ -6,6 +6,9 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-03-04
+- .
+
 # 2025-02-19
 - SustainKieker Hackathon demonstration (failed on a new laptop. looking into it)
 - Fix logging backend for the Kieker agent
