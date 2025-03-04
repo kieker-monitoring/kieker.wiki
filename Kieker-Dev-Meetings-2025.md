@@ -8,7 +8,7 @@
 
 # 2025-03-04
 - Pinpoint, Skywalking, Scouter mostly done. Marcel can have a look at MyPerf4j.
-- archive.apache.org
+- For downloading software, use archive.apache.org instead of {downloads,dlcdn}.apache.org
 - Submit MooBench paper & also to SPEC RG repository
 
 # 2025-02-19
