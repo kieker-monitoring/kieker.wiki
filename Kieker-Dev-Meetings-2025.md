@@ -10,6 +10,8 @@
 - Pinpoint, Skywalking, Scouter mostly done. Marcel can have a look at MyPerf4j.
 - For downloading software, use archive.apache.org instead of {downloads,dlcdn}.apache.org
 - Submit MooBench paper & also to SPEC RG repository
+- Keep looking at PR-2868 Update gradle wrapper to 8.12.1 PR-2868 (Marcel access to Jenkins (VPN))
+- GitHub action benchmark uses Kieker to instrument the target application and create call trees and find performance changes, using peass (Root Cause Analysis).
 
 # 2025-02-19
 - SustainKieker Hackathon demonstration (failed on a new laptop. looking into it)
