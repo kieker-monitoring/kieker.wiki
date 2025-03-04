@@ -11,7 +11,7 @@
 - For downloading software, use archive.apache.org instead of {downloads,dlcdn}.apache.org
 - Submit MooBench paper & also to SPEC RG repository
 - Keep looking at PR-2868 (Update gradle wrapper to 8.12.1) (Marcel access to the Kiel SE Jenkins (including VPN access))
-- GitHub action benchmark uses Kieker to instrument the target application and create call trees and find performance changes, using peass (Root Cause Analysis).
+- Marcel's master student: GitHub action benchmark uses Kieker to instrument the target application and create call trees and find performance changes, using peass (Root Cause Analysis).
 
 # 2025-02-19
 - SustainKieker Hackathon demonstration (failed on a new laptop. looking into it)
