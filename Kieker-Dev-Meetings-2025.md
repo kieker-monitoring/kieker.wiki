@@ -9,7 +9,11 @@
 # 2025-03-18
 - Pinpoint: Step by step debugging necessary, log files seem to "disappear"
 - MooBench Kieker-python: Doesn't work anymore (https://github.com/kieker-monitoring/moobench/actions/runs/13917873477), can anybody have a look?
+  * Further errors, needs debugging
 - Easeagent (Shinhyung): Their Spring Petclinic Benchmark works (with minor changes. See this [branch](https://github.com/shinhyungyang/easeagent-spring-petclinic/tree/reconfigure-demo)). It uses the Grafana Tempo backend. Easeagent uses a plugin system to enable traceability for different services. Currently testing a mockup plugin, which will become a Moobench plugin.
+- Marcel started MyPerf4j (added agent)
+  * Currently not terminating
+  * Probably next step: visualvm / jstack
 
 # 2025-03-04
 - Pinpoint, Skywalking, Scouter mostly done. Marcel can have a look at MyPerf4j.
