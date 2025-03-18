@@ -14,6 +14,7 @@
 - Marcel started MyPerf4j (added agent)
   * Currently not terminating
   * Probably next step: visualvm / jstack
+- Potential venue: https://dsd-seaa.com/seaa-call-for-papers-2025/
 
 # 2025-03-04
 - Pinpoint, Skywalking, Scouter mostly done. Marcel can have a look at MyPerf4j.
