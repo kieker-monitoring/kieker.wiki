@@ -46,3 +46,6 @@ Apache License, Version 2.0
 * [Binaries (OS independent)](https://github.com/kieker-monitoring/kieker/releases/download/2.0.2/kieker-2.0.2-binaries.tar.gz)
 * [Sources](https://github.com/kieker-monitoring/kieker/archive/refs/tags/2.0.2.zip)
 * [JavaDoc](https://github.com/kieker-monitoring/kieker/releases/download/2.0.2/kieker-2.0.2-javadoc.jar)
+
+## Related publications and projects
+* TBD.
