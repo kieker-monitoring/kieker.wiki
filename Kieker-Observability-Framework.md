@@ -29,12 +29,12 @@ Java 11 or later
 * Reiner Jung, reiner.jung(at)email.uni-kiel.de
   <br>Kiel University, Software Engineering Group
   <br>Christian-Albrechts-Platz 4, 24118 Kiel, Germany
-* David Georg Reichelt, d.g.reichelt(at)lancaster.ac.uk
-  <br>Lancaster University Leipzig, School of Computing & Communications
-  <br>Nikolaistrasse 10, 04109 Leipzig, Germany
 * Shinhyung Yang, shinhyung.yang(at)email.uni-kiel.de
   <br>Kiel University, Software Engineering Group
   <br>Christian-Albrechts-Platz 4, 24118 Kiel, Germany
+* David Georg Reichelt, d.g.reichelt(at)lancaster.ac.uk
+  <br>Lancaster University Leipzig, School of Computing & Communications
+  <br>Nikolaistrasse 10, 04109 Leipzig, Germany
 
 ## Version
 2.0.2
@@ -48,4 +48,13 @@ Apache License, Version 2.0
 * [JavaDoc](https://github.com/kieker-monitoring/kieker/releases/download/2.0.2/kieker-2.0.2-javadoc.jar)
 
 ## Related publications and projects
-* TBD.
+
+* Shinhyung Yang, David Georg Reichelt, Reiner Jung, Marcel Hansson and Wilhelm Hasselbring, The Kieker Observability Framework Version 2. In Companion of the 16th ACM/SPEC International Conference on Performance Engineering (ICPE 2025), May 5–9, 2025, Toronto, ON, Canada. DOI 10.1145/3680256.3721972
+
+* Wilhelm Hasselbring and André van Hoorn, Kieker: A monitoring framework for software engineering research. Software Impacts, 5. pp.  1-5. DOI 10.1016/j.simpa.2020.100019.
+
+* André van Hoorn, Jan Waller and Wilhelm Hasselbring, Kieker: A Framework for Application Performance Monitoring and Dynamic Software Analysis, in: Proceedings of the 3rd ACM/SPEC International Conference on Performance Engineering (ICPE 2012), pages 247-248, ACM, 2012. DOI 10.1145/2188286.2188326.
+
+* André van Hoorn, Matthias Rohr, Wilhelm Hasselbring, Jan Waller, Jens Ehlers, Sören Frey and Dennis Kieselhorst, Continuous Monitoring of Software Services: Design and Application of the Kieker Framework, Department of Computer Science, University of Kiel, Germany, number TR-0921, 2009.
+
+* Matthias Rohr, André van Hoorn, Jasminka Matevska, Nils Sommer, Lena Stoever, Simon Giesecke and Wilhelm Hasselbring, Kieker: Continuous Monitoring and on demand Visualization of Java Software Behavior, in: Proceedings of the IASTED International Conference on Soft
