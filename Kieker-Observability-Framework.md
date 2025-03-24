@@ -57,4 +57,4 @@ Apache License, Version 2.0
 
 * André van Hoorn, Matthias Rohr, Wilhelm Hasselbring, Jan Waller, Jens Ehlers, Sören Frey and Dennis Kieselhorst, Continuous Monitoring of Software Services: Design and Application of the Kieker Framework, Department of Computer Science, University of Kiel, Germany, number TR-0921, 2009.
 
-* Matthias Rohr, André van Hoorn, Jasminka Matevska, Nils Sommer, Lena Stoever, Simon Giesecke and Wilhelm Hasselbring, Kieker: Continuous Monitoring and on demand Visualization of Java Software Behavior, in: Proceedings of the IASTED International Conference on Soft
+* Matthias Rohr, André van Hoorn, Jasminka Matevska, Nils Sommer, Lena Stoever, Simon Giesecke and Wilhelm Hasselbring, Kieker: Continuous Monitoring and on demand Visualization of Java Software Behavior, in: Proceedings of the IASTED International Conference on Software Engineering 2008 (SE '08), pages 80-85, ACTA Press, 2008
