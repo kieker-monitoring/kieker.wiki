@@ -23,18 +23,18 @@ Java 11 or later
 * and [others](https://kieker-monitoring.net/framework/)
 
 ## Maintainers
-* Marcel Hansson, marcel.hansson(at)uni-hamburg.de
-  <br>University of Hamburg, Department of Informatics
-  <br>Mittelweg 177, 20148 Hamburg, Germany
-* Reiner Jung, reiner.jung(at)email.uni-kiel.de
-  <br>Kiel University, Software Engineering Group
-  <br>Christian-Albrechts-Platz 4, 24118 Kiel, Germany
 * Shinhyung Yang, shinhyung.yang(at)email.uni-kiel.de
   <br>Kiel University, Software Engineering Group
   <br>Christian-Albrechts-Platz 4, 24118 Kiel, Germany
 * David Georg Reichelt, d.g.reichelt(at)lancaster.ac.uk
   <br>Lancaster University Leipzig, School of Computing & Communications
   <br>Nikolaistrasse 10, 04109 Leipzig, Germany
+* Marcel Hansson, marcel.hansson(at)uni-hamburg.de
+  <br>University of Hamburg, Department of Informatics
+  <br>Mittelweg 177, 20148 Hamburg, Germany
+* Reiner Jung, reiner.jung(at)email.uni-kiel.de
+  <br>Kiel University, Software Engineering Group
+  <br>Christian-Albrechts-Platz 4, 24118 Kiel, Germany
 
 ## Version
 2.0.2
