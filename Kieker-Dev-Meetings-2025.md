@@ -6,6 +6,9 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-04-01
+- Adding PlantUML support in trace analysis
+
 # 2025-03-18
 - Pinpoint: Step by step debugging necessary, log files seem to "disappear"
 - MooBench Kieker-python: Doesn't work anymore (https://github.com/kieker-monitoring/moobench/actions/runs/13917873477), can anybody have a look?
