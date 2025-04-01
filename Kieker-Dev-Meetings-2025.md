@@ -9,7 +9,11 @@
 # 2025-04-01
 - Adding [PlantUML](https://plantuml.com/) support in trace analysis
 - Kieker for python repository fixed
--
+- Gradle update to 8.13:
+  * Build in Jenkings fails due to missing linux lib (ld-linux-x86-64.so.2)
+  * Maybe a problem with the used docker image
+- MyPerf4j:
+  * Some schedulers are spawned -> possible culprit for the system not terminating
 
 # 2025-03-18
 - Pinpoint: Step by step debugging necessary, log files seem to "disappear"
