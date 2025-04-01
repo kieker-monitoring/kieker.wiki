@@ -39,6 +39,7 @@ Check if the generated unit tests are available for all records of previous rele
 * Execute a build to update version strings etc.: `./gradlew clean distribute -x check -x test`
 * Commit the changes
 * Push the branch: `git push -u origin $VERSION`
+* Now wait for some time - building on Jenkins will take a while
 
 ## 3. Download all release files
 
