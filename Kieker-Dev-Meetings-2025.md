@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-04-01
-- Adding PlantUML support in trace analysis
+- Adding [PlantUML](https://plantuml.com/) support in trace analysis
 - Kieker for python repository fixed
 -
 
