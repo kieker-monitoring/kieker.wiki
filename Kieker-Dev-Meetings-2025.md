@@ -7,13 +7,19 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-04-01
-- Adding [PlantUML](https://plantuml.com/) support in trace analysis
+- Adding [PlantUML](https://plantuml.com/) support in Trace Analysis
+  * Make the graph generation par generic, so other analyisis (e.g., dar and sar) can use it
 - Kieker for python repository fixed
 - Gradle update to 8.13:
-  * Build in Jenkings fails due to missing linux lib (ld-linux-x86-64.so.2)
+  * Build in Jenkins fails due to missing linux lib (ld-linux-x86-64.so.2)
   * Maybe a problem with the used docker image
 - MyPerf4j:
   * Some scheduler threads are created -> possible cause for the system not terminating
+- More agents:
+  * [TAU](https://www.cs.uoregon.edu/research/tau/home.php), [GitHub repo](https://github.com/UO-OACISS/tau2)
+  * [score-p](https://www.vi-hps.org/projects/score-p/), [GitLab repo](https://gitlab.com/score-p/scorep)
+- Make a 2.0.3 release (David)
+- Launch the new trace analysis after the 2.0.3 release
 
 # 2025-03-18
 - Pinpoint: Step by step debugging necessary, log files seem to "disappear"
