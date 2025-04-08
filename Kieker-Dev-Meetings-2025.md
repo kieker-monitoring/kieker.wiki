@@ -8,7 +8,7 @@
 
 # 2025-04-15
 - Kieker 4 Python probe still exhibits some issue.
-  - No errors reported but **almost no execution time**. The overall benchmarking runtime decreased from 29 hrs to 15 hrs (See the build time trending graph here:[BuildTimeTrends-MooBench-Jenkins](https://github.com/user-attachments/assets/2cf0a103-9e47-4c9e-b07a-9f71c96886f6)).
+  - No errors reported but **almost no execution time**. The overall benchmarking runtime decreased from 29 hrs to 15 hrs (See the build time trending graph [here](https://github.com/user-attachments/assets/2cf0a103-9e47-4c9e-b07a-9f71c96886f6)).
 # 2025-04-01
 - Adding [PlantUML](https://plantuml.com/) support in Trace Analysis
   * Make the graph generation par generic, so other analyisis (e.g., dar and sar) can use it
