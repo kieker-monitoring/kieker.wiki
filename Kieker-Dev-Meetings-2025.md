@@ -10,9 +10,9 @@
 - Kieker 4 Python probe still exhibits some issue.
   - No errors reported but **almost no execution time**. The overall benchmarking runtime decreased from 29 hrs to 15 hrs (See the build time trending graph [here](https://github.com/user-attachments/assets/2cf0a103-9e47-4c9e-b07a-9f71c96886f6)).
 - More agents:
-  - [coroot](https://coroot.com/)([GitHub repo](https://github.com/coroot/coroot))
-  - [SigNoz](https://signoz.io/)([GitHub repo](https://github.com/SigNoz/signoz))
-  - [New Relic](https://newrelic.com/)'s [Pixie](https://px.dev/)([GitHub repo](https://github.com/pixie-io/pixie))
+  - [coroot](https://coroot.com/) ([GitHub repo](https://github.com/coroot/coroot))
+  - [SigNoz](https://signoz.io/) ([GitHub repo](https://github.com/SigNoz/signoz))
+  - [New Relic](https://newrelic.com/)'s [Pixie](https://px.dev/) ([GitHub repo](https://github.com/pixie-io/pixie))
 # 2025-04-01
 - Adding [PlantUML](https://plantuml.com/) support in Trace Analysis
   * Make the graph generation par generic, so other analyisis (e.g., dar and sar) can use it
