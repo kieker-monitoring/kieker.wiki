@@ -17,6 +17,8 @@
 - Preliminary results of MooBench on Raspberry Pi 5 is available (benchmark time is too short: ~8 hrs)
 - Petri net
 - OpenTelemetry/Prometheus - io.opentelemetry.exporter.logging.LoggingSpanExporter is executed
+  - locally it works fine. Probably with CI configurations.
+- Kieker release process
 # 2025-04-01
 - Adding [PlantUML](https://plantuml.com/) support in Trace Analysis
   * Make the graph generation par generic, so other analyisis (e.g., dar and sar) can use it
