@@ -10,7 +10,7 @@
 - Kieker 4 Python probe still exhibits some issue.
   - No errors reported but **almost no execution time**. The overall benchmarking runtime decreased from 29 hrs to 15 hrs (See the build time trending graph [here](https://github.com/user-attachments/assets/2cf0a103-9e47-4c9e-b07a-9f71c96886f6)).
   - We can disable write-to-file approaches after fixing the current issue.
-  - Start from "No loggging - A" (Reiner)
+  - Start debugging "No loggging - A" (Reiner)
 - More agents
   - [coroot](https://coroot.com/) ([GitHub repo](https://github.com/coroot/coroot)) (OpenTelemetry, eBPF)
   - [SigNoz](https://signoz.io/) ([GitHub repo](https://github.com/SigNoz/signoz)) (OpenTelemetry)
