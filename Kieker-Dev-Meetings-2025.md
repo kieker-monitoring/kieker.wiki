@@ -14,6 +14,7 @@
   - [SigNoz](https://signoz.io/) ([GitHub repo](https://github.com/SigNoz/signoz)) (OpenTelemetry)
   - [Pixie](https://px.dev/) ([GitHub repo](https://github.com/pixie-io/pixie)) (eBPF)
 - Preliminary results of MooBench on Raspberry Pi 5 is available (benchmark time is too short: ~8 hrs)
+- Petri net
 # 2025-04-01
 - Adding [PlantUML](https://plantuml.com/) support in Trace Analysis
   * Make the graph generation par generic, so other analyisis (e.g., dar and sar) can use it
