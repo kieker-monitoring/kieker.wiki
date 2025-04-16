@@ -16,6 +16,8 @@
   - Java Mission Control (JMC)
 - Preliminary results of MooBench on Raspberry Pi 5 is available (benchmark time is too short: ~8 hrs)
 - Petri net
+  - General approaches to make an interdisciplinary research between Kieker and Petri net.
+  - Need an example with concurrent operations, e.g., TeaStore
 - OpenTelemetry/Prometheus - io.opentelemetry.exporter.logging.LoggingSpanExporter is executed
   - locally it works fine. Probably with CI configurations.
 - Kieker release process
