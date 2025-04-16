@@ -22,7 +22,7 @@
   - Need an example with concurrent operations, e.g., TeaStore
 - OpenTelemetry/Prometheus - io.opentelemetry.exporter.logging.LoggingSpanExporter is executed
   - locally it works fine. Probably with CI configurations.
-- Kieker release process
+- Some issue with the Kieker release process. (David)
 # 2025-04-01
 - Adding [PlantUML](https://plantuml.com/) support in Trace Analysis
   * Make the graph generation par generic, so other analyisis (e.g., dar and sar) can use it
