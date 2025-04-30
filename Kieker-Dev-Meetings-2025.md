@@ -10,6 +10,7 @@
 - [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
 - Update bytebuddy to the latest
 - Tutorial contents
+- Span to Records proof of concept for SSP
 
 # 2025-04-15
 - Kieker 4 Python probe still exhibits some issue.
