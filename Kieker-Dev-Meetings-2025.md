@@ -8,6 +8,7 @@
 
 # 2025-04-30
 - [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
+  - Make a minimal test case whether the new Kieker build works (Shinhyung)
 - Update bytebuddy to the latest
 - Tutorial contents
 - Span to Records proof of concept implementation for SSP 2025
