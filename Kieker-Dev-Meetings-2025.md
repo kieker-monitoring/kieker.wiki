@@ -7,7 +7,8 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-04-30
-- tbd
+- [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
+- Update bytebuddy to the latest
 
 # 2025-04-15
 - Kieker 4 Python probe still exhibits some issue.
