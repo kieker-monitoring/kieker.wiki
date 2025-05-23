@@ -12,6 +12,10 @@
   - Kafka 4.0.0 and jdk24 (Shinhyung)
   - gradle (Marcel)
 - Submitting Kieker to Apache / CNCF
+- SSP
+  - Span to Records (David)
+  - Nyrkio (Shinhyung)
+  - Petri nets (Marcel)
 
 # 2025-04-30
 - [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
