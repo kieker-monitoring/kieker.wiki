@@ -6,6 +6,10 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-05-23
+- Nyrkio examples (Shinhyung)
+- some more
+
 # 2025-04-30
 - [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
   - Make a minimal test case whether the new Kieker build works (Shinhyung)
