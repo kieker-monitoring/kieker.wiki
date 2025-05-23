@@ -14,9 +14,9 @@
 - Submitting Kieker to Apache / CNCF
 - SSP
   - Span to Records (David)
-- Next meeting: 03.06.2025 17:00 h
   - Nyrkio (Shinhyung)
   - Petri nets (Marcel)
+- Next meeting: 03.06.2025 17:00 h
 
 # 2025-04-30
 - [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
