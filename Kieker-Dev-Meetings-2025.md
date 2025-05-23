@@ -9,6 +9,7 @@
 # 2025-05-23
 - Nyrkio examples (Shinhyung)
 - Merge requests: Kafka 4.0.0 and jdk24 (Shinhyung)
+- Submitting Kieker to Apache / CNCF
 
 # 2025-04-30
 - [GH-11] Java 23 compatibility with AspectJ -> update to 1.9.24
