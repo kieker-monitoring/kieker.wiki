@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-06-03
-- TBD
+- JUnit5 updates to sar and mop
 
 # 2025-05-23
 - Nyrkio examples (Shinhyung)
