@@ -9,6 +9,7 @@
 # 2025-06-03
 - JUnit5 updates to sar and mop
 - upgrade Kieker to Java 17 (Marcel)
+- Move to standard JDK docker image
 
 # 2025-05-23
 - Nyrkio examples (Shinhyung)
