@@ -6,6 +6,9 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-06-03
+- TBD
+
 # 2025-05-23
 - Nyrkio examples (Shinhyung)
 - Merge requests
