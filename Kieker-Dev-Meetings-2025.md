@@ -8,7 +8,7 @@
 
 # 2025-06-03
 - Updating sar and mop
-  - Update `org.junit.Test` to org.`junit.jupiter.api.Test`
+  - Update `org.junit.Test` to `org.junit.jupiter.api.Test`
 - upgrade Kieker to Java 17 (Marcel)
 - Move to standard JDK docker image
 
