@@ -7,7 +7,8 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-06-03
-- JUnit5 updates to sar and mop
+- Updating sar and mop
+  - Update `org.junit.Test` to org.`junit.jupiter.api.Test`
 - upgrade Kieker to Java 17 (Marcel)
 - Move to standard JDK docker image
 
