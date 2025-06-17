@@ -8,7 +8,7 @@
 
 # 2025-06-17
 - Current progress and discussion for MooBench change point detection
--
+- [GH-15] https://github.com/kieker-monitoring/kieker/issues/2944
 
 # 2025-06-03
 - Updating sar and mop
