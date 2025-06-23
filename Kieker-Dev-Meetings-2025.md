@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-07-01
-- [coroot](https://github.com/coroot/coroot): observability framework using eBPF.
+- [coroot](https://github.com/coroot/coroot): observability framework using eBPF. ([OpenTelemetry for Go blog post](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/))
 - more agendas
 
 # 2025-06-17
