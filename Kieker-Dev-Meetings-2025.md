@@ -6,6 +6,10 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-07-01
+- [coroot](https://github.com/coroot/coroot) observability framework using eBPF.
+- more agendas
+
 # 2025-06-17
 - Current progress and discussion for MooBench change point detection
 - [GH-15] https://github.com/kieker-monitoring/kieker/issues/2944
