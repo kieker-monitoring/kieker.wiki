@@ -8,7 +8,8 @@
 
 # 2025-07-01
 - [coroot](https://github.com/coroot/coroot): observability framework using eBPF. ([OpenTelemetry for Go blog post](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/))
-- more agendas
+- Progress on GitHub runner performance changes (shinhyung)
+- Monitoring Renew with Kieker
 
 # 2025-06-17
 - Current progress and discussion for MooBench change point detection
