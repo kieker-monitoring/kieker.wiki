@@ -9,6 +9,8 @@
 # 2025-07-01
 - [coroot](https://github.com/coroot/coroot): observability framework using eBPF. ([OpenTelemetry for Go blog post](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/))
 - Progress on GitHub runner performance changes (Shinhyung)
+  - Provide statistical data (mean, stddev)
+  - Kernel versions comparison
 - Monitoring Renew with Kieker (Shinhyung, Marcel)
 - Using TeeTime as an automatic module (Marcel)
 
