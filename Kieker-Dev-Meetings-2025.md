@@ -8,6 +8,16 @@
 
 # 2025-07-22
 - Kieker snapshot maven upload issue: [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
+  - First thing: check the Maven central API changes
+  - https://central.sonatype.org/pages/ossrh-eol/
+  - https://central.sonatype.org/publish/publish-portal-ossrh-staging-api/#configuring-the-repository
+- Review pull request: https://github.com/kieker-monitoring/kieker/pull/2965 (Shinhyung)
+- Observability of the Module-based [Renew](http://www.renew.de/) Framework (Marcel, Shinhyung)
+  - Try to use exported environment variables
+  - Programatically load java agents in all plugins/modules
+  - Try to get results and publish to SSP
+- SustainKieker meeting in Leipzig
+  - Check hybrid meeting availability (David)
 
 # 2025-07-01
 - [coroot](https://github.com/coroot/coroot): observability framework using eBPF. ([OpenTelemetry for Go blog post](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/))
