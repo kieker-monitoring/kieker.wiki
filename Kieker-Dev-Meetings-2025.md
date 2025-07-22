@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-07-22
-- Kieker snapshot maven upload issue. [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
+- Kieker snapshot maven upload issue: [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
 
 # 2025-07-01
 - [coroot](https://github.com/coroot/coroot): observability framework using eBPF. ([OpenTelemetry for Go blog post](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/))
