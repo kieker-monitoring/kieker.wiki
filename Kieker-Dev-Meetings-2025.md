@@ -15,6 +15,7 @@
 - Observability of the Module-based [Renew](http://www.renew.de/) Framework (Marcel, Shinhyung)
   - Try to use exported environment variables
   - Programatically load java agents in all plugins/modules
+  - Use Kieker source instrumentation (https://github.com/DaGeRe/kieker-source-instrumentation-dagere)
   - Try to get results and publish to SSP
 - SustainKieker meeting in Leipzig
   - Check hybrid meeting availability (David)
