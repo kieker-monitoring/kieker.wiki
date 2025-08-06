@@ -9,6 +9,7 @@
 # 2025-08-06
 - Kieker maven upload ([GH-17](https://github.com/kieker-monitoring/kieker/issues/2964))
   - shinhyung: wants to continue looking at it after SSP25 submission
+- Observability of module-based Java applications
 
 # 2025-07-22
 - Kieker snapshot maven upload issue: [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
