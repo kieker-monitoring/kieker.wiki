@@ -15,6 +15,7 @@
 - Observability of the Module-based [Renew](http://www.renew.de/) Framework (Marcel, Shinhyung)
   - [source code instrumentation](https://github.com/DaGeRe/kieker-source-instrumentation-dagere), works until it freezes (in a few moments..).
   - Try to use VisualVM for debugging
+  - Try to modify module-info of the loader .. AspectJ might work (hopefully.)
 
 # 2025-07-22
 - Kieker snapshot maven upload issue: [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
