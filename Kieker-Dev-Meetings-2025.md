@@ -13,6 +13,7 @@
 - [OpenProject](https://www.openproject.org/community-edition/) instead of Confluence
   - now that they change license policy from October
 - Observability of the Module-based [Renew](http://www.renew.de/) Framework (Marcel, Shinhyung)
+  - Dynamic loading of module layers is hard to deal with. Most module-based framework may not use the feature.
   - [source code instrumentation](https://github.com/DaGeRe/kieker-source-instrumentation-dagere), works until it freezes (in a few moments..).
   - Try to use VisualVM for debugging
   - Try to modify module-info of the loader .. AspectJ might work (hopefully.)
