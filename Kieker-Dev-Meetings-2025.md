@@ -10,6 +10,8 @@
 - Kieker maven upload ([GH-17](https://github.com/kieker-monitoring/kieker/issues/2964))
   - shinhyung: wants to continue looking at it after SSP25 submission
 - Observability of module-based Java applications
+- [OpenProject](https://www.openproject.org/community-edition/) instead of Confluence
+  - now that they change license policy from October
 
 # 2025-07-22
 - Kieker snapshot maven upload issue: [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
