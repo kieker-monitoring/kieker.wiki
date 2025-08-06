@@ -17,6 +17,7 @@
   - [source code instrumentation](https://github.com/DaGeRe/kieker-source-instrumentation-dagere), works until it freezes (in a few moments..).
   - Try to use VisualVM for debugging
   - Try to modify module-info of the loader .. AspectJ might work (hopefully.)
+  - Note: Renew vs. [Layrry](https://github.com/moditect/layrry)
 
 # 2025-07-22
 - Kieker snapshot maven upload issue: [GH-17](https://github.com/kieker-monitoring/kieker/issues/2964)
