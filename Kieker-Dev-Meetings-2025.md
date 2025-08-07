@@ -9,7 +9,6 @@
 # 2025-08-06
 - Kieker maven upload ([GH-17](https://github.com/kieker-monitoring/kieker/issues/2964))
   - shinhyung: wants to continue looking at it after SSP25 submission
-- Observability of module-based Java applications
 - [OpenProject](https://www.openproject.org/community-edition/) instead of Confluence
   - now that they change license policy from October
 - Observability of the Module-based [Renew](http://www.renew.de/) Framework (Marcel, Shinhyung)
