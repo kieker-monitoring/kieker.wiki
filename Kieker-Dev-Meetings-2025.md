@@ -8,9 +8,10 @@
 
 # 2025-09-02
 - Migrate to OSSRH staging API (merged)
-- Provide new paper to the README.md file
+- Provide new paper to the README.md file (Shinhyung)
   - Yang, S., Reichelt, D. G., Jung, R., Hansson, M., & Hasselbring, W. (2025, May). The Kieker Observability Framework Version 2. In Companion of the 16th ACM/SPEC International Conference on Performance Engineering (pp. 11-15).
-- Renew-Kieker: Paper, Binary writer (TCP writer: how to set it up)
+- Renew-Kieker: Paper, Binary writer (TCP writer: how to set it up) (Marcel)
+- Tracing paper: maybe some draft by next meeting (David)
 
 # 2025-08-06
 - Kieker maven upload ([GH-17](https://github.com/kieker-monitoring/kieker/issues/2964))
