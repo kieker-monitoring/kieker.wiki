@@ -7,7 +7,7 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-09-02
-- TBD
+- Migrate to OSSRH staging API (merged)
 
 # 2025-08-06
 - Kieker maven upload ([GH-17](https://github.com/kieker-monitoring/kieker/issues/2964))
