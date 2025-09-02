@@ -6,6 +6,9 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-09-02
+- TBD
+
 # 2025-08-06
 - Kieker maven upload ([GH-17](https://github.com/kieker-monitoring/kieker/issues/2964))
   - shinhyung: wants to continue looking at it after SSP25 submission
