@@ -9,7 +9,7 @@
 # 2025-09-17
 - Tracing Paper
   - EaseAgent (shinhyung)
-    - uses the ByteBuddy technology and implements [Google's Dapper tracing](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
+    - uses the [ByteBuddy technology](https://github.com/megaease/easeagent?tab=readme-ov-file#description) and implements [Google's Dapper tracing](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
     - provides high-level APIs, some undocumented. Maybe I just need some configuration to run method-level tracing.
 - Kieker
   - Dependency versions maintained by [`gradle.properties`](https://github.com/kieker-monitoring/kieker/blob/main/gradle.properties)
