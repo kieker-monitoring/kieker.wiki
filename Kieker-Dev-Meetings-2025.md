@@ -16,6 +16,9 @@
     - https://github.com/dependabot/dependabot-core/issues/1618
     - https://github.com/ben-manes/gradle-versions-plugin
   - Support for IntelliJ (particularly Kieker coding convention migration)
+- MooBench agents
+  - Skywalking
+  - Scouter (TBD)
 
 # 2025-09-02
 - Migrate to OSSRH staging API (merged)
