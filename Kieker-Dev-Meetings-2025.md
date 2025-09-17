@@ -6,6 +6,15 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-09-17
+- Tracing Paper
+  - EaseAgent (shinhyung)
+    - uses the ByteBuddy technology and implements [Google's Dapper tracing](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)
+    - provides high-level APIs, some undocumented. Maybe I just need some configuration to run method-level tracing.
+- Kieker
+  - Dependency versions maintained by [`gradle.properties`](https://github.com/kieker-monitoring/kieker/blob/main/gradle.properties)
+  - Support for IntelliJ (particularly Kieker coding convention migration)
+
 # 2025-09-02
 - Migrate to OSSRH staging API (merged)
 - Provide new paper to the README.md file (Shinhyung)
