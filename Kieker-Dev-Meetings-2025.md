@@ -14,6 +14,7 @@
 - Kieker
   - Dependency versions maintained by [`gradle.properties`](https://github.com/kieker-monitoring/kieker/blob/main/gradle.properties)
     - https://github.com/dependabot/dependabot-core/issues/1618
+    - https://github.com/ben-manes/gradle-versions-plugin
   - Support for IntelliJ (particularly Kieker coding convention migration)
 
 # 2025-09-02
