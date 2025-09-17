@@ -13,6 +13,7 @@
     - provides high-level APIs, some undocumented. Maybe I just need some configuration to run method-level tracing.
 - Kieker
   - Dependency versions maintained by [`gradle.properties`](https://github.com/kieker-monitoring/kieker/blob/main/gradle.properties)
+    - https://github.com/dependabot/dependabot-core/issues/1618
   - Support for IntelliJ (particularly Kieker coding convention migration)
 
 # 2025-09-02
