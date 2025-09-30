@@ -10,7 +10,7 @@
 - Tracing Paper
   - EasyAgent (shinhyung)
     - on hold (possibly, just implement our own method-level tracer)
-  - Produce results on Raspberry Pi 4?
+  - Produce another set of results on Raspberry Pi 4 (ARM64)?
 # 2025-09-17
 - Tracing Paper
   - EaseAgent (shinhyung)
