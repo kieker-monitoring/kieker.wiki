@@ -6,6 +6,10 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-09-30
+- EasyAgent (shinhyung)
+  - on hold (possibly, just implement our own method-level tracer)
+- tbd
 # 2025-09-17
 - Tracing Paper
   - EaseAgent (shinhyung)
