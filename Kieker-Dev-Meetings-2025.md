@@ -6,6 +6,9 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-10-14 (TBD)
+- Deploying junit-jupiter 6.0.0 requires Java 17 [GH-22](https://github.com/kieker-monitoring/kieker/issues/2992)
+
 # 2025-09-30
 - Tracing Paper
   - EasyAgent (shinhyung)
