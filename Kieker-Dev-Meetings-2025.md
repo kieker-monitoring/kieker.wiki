@@ -8,6 +8,7 @@
 
 # 2025-10-14 (TBD)
 - Deploying junit-jupiter 6.0.0 requires Java 17 [GH-22](https://github.com/kieker-monitoring/kieker/issues/2992)
+- kieker-release-check still uses openjdk11 docker image [GH-23](https://github.com/kieker-monitoring/kieker/issues/3000)
 
 # 2025-09-30
 - Tracing Paper
