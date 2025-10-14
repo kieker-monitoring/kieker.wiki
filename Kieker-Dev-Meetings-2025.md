@@ -11,6 +11,7 @@
 - kieker-release-check still uses openjdk11 docker image [GH-23](https://github.com/kieker-monitoring/kieker/issues/3000)
 - Tracing paper
   - Use OneDrive for sharing experimental data
+  - Scouter: still throwing away traces
 
 # 2025-09-30
 - Tracing Paper
