@@ -13,6 +13,7 @@
   - OpenTelemetry-java and Skywalking-java work on Raspberry Pi 4 (Shinhyung)
   - Use OneDrive for sharing experimental data (David)
   - Scouter: still throwing away traces (Marcel)
+- Meeting next week on Tuesday, October 21
 
 # 2025-09-30
 - Tracing Paper
