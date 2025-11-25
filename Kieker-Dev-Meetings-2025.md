@@ -10,7 +10,10 @@
 - 2.0.3 release
 - Fix unstable build (main branch)
 - Trying Dynatrace agent
+  - OpenTelemetry
+  - Cassandra (instead of in-memory storage)
 - Monitoring Open-Xchange AppSuite 8
+  - https://gitlab.opencode.de/bmi/opendesk/component-code/groupware/appsuite8
 
 # 2025-10-14
 - Deploying junit-jupiter 6.0.0 requires Java 17 [GH-22](https://github.com/kieker-monitoring/kieker/issues/2992)
