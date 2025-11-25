@@ -10,6 +10,7 @@
 - 2.0.3 release
 - Fix unstable build (main branch)
 - Trying Dynatrace agent
+- Monitoring Open-Xchange
 
 # 2025-10-14
 - Deploying junit-jupiter 6.0.0 requires Java 17 [GH-22](https://github.com/kieker-monitoring/kieker/issues/2992)
