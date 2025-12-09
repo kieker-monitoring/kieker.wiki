@@ -7,7 +7,15 @@
 - Redundancy issue when packaging Kieker
 
 # 2025-12-09
-- TBD
+- New framework for MooBench (ongoing by Shinhyung)
+  - OpenTelemetry for javascript
+  - Past work on Web application (Javascript) automatic instrumentation (Reiner & Shinhyung)
+  - kieker-lang-pack-c: kernel visualization (ongoing by Shinhyung)
+- Monitoring OpenExchange (Reiner)
+  - Compilation issue
+- kieker project mirror on opencode.de (Reiner)
+- Next meeting on Jan 6, 2026
+  - [New page: Kieker Dev Meetings 2026](https://github.com/kieker-monitoring/kieker/wiki/Kieker-Dev-Meetings-2026)
 
 # 2025-11-25
 - 2.0.3 release
