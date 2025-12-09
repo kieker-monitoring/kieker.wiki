@@ -6,6 +6,9 @@
 - Incorporating new features (OpenTelemetry etc.)
 - Redundancy issue when packaging Kieker
 
+# 2025-12-09
+- TBD
+
 # 2025-11-25
 - 2.0.3 release
 - Fix unstable build (main branch)
