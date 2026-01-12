@@ -1,2 +1,2 @@
 # 2026-01-12
-- TBD
+- Debugging the new Trace Analysis on `bin/dev/release-check-extended.sh` (Yorrick)
