@@ -33,7 +33,7 @@ Check if the generated unit tests are available for all records of previous rele
    * `./gradlew updateLicenseHeaderYear`
 * Commit and push the changes to have a first step in case you want to go back to a prior state
 * Update the history file
-  * Create a temporary tag and push it (`git tag XXX && git push origin XXX)
+  * Create a temporary tag and push it (`git tag XXX && git push origin tag XXX)
   * Draft a release on GitHub, auto-generate release-notes, edit the `HISTORY` file and commit
   * Delete the release and the tag (this was just to get the release notes, since manual creation is time-consuming)
 * Execute a build to update version strings etc.: `./gradlew clean distribute -x check -x test`
