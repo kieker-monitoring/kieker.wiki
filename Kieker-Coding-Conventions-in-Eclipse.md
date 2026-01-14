@@ -16,7 +16,7 @@ Now, start Eclipse. Select a project in the **Package- Explorer**. Right-click o
 * Unfold the **Java Code Style** option and then **Clean Up**. This will open the clean up form in the dialog.
 * Check the **Enable project specific settings**. This enables all the dialog options below.
 
-<img alt="Cleanup.png" src="https://github.com/user-attachments/assets/dddfa1d9-6f45-4e45-bf82-d4d82085bf64" height="500">
+  <img alt="Cleanup.png" src="https://github.com/user-attachments/assets/dddfa1d9-6f45-4e45-bf82-d4d82085bf64" height="500">
 
 * Now click on the **Import...**-button under **Active - Profile**. This brings up a file dialog.
 * Select in the file dialog the kieker-eclipse-cleanup.xml. It can be found on git at [/kieker-eclipse-cleanup.xml](https://github.com/kieker-monitoring/kieker/blob/main/kieker-eclipse-cleanup.xml).
@@ -28,7 +28,7 @@ Now, start Eclipse. Select a project in the **Package- Explorer**. Right-click o
 * Unfold the **Java Code Style** option and then **Formatter**. This will open the formatter form in the dialog.
 * Check the **Enable project specific settings**. This enables all the dialog options below.
 
-<img alt="Formatter.png" src="https://github.com/user-attachments/assets/4e52c3cf-88f4-4e4b-ab13-7ce0b31d3726" height="500">
+  <img alt="Formatter.png" src="https://github.com/user-attachments/assets/4e52c3cf-88f4-4e4b-ab13-7ce0b31d3726" height="500">
 
 * Now click on the **Import...**-button under **Active - Profile**. This brings up a file dialog.
 * Select in the file dialog the kieker-eclipse-formatter.xml. It can be found on git at [/kieker-eclipse-formatter.xml](https://github.com/kieker-monitoring/kieker/blob/main/kieker-eclipse-formatter.xml).
@@ -40,7 +40,7 @@ Now, start Eclipse. Select a project in the **Package- Explorer**. Right-click o
 * Unfold the **Java Code Style** option and then **Organize Imports**. This will open the Organize imports form in the dialog.
 * Check the **Enable project-specific settings**. This enables all the dialog options below.
 
-<img alt="OrganizeImports.png" src="https://github.com/user-attachments/assets/c5e2d1f2-f958-43a6-9b00-7fcb81fd2aa8" height="500">
+  <img alt="OrganizeImports.png" src="https://github.com/user-attachments/assets/c5e2d1f2-f958-43a6-9b00-7fcb81fd2aa8" height="500">
 
 * Now click on the **Import...**-button. This brings up a file dialog.
 * Select in the file dialog the kieker-eclipse.importorder. It can be found on git at [/kieker-eclipse.importorder](https://github.com/kieker-monitoring/kieker/blob/main/kieker-eclipse.importorder).
@@ -53,32 +53,32 @@ Save actions are applied to the content while saving the file. the are setup in 
 * Unfold the **Java Editor** option and select **Save Actions**.
 * Check the **Enable project specific settings**. This enables all the dialog options below.
 
-<img alt="SaveActions.png" src="https://github.com/user-attachments/assets/0c365b9b-5217-4ce7-b283-2d4b86819417" height="500">
+  <img alt="SaveActions.png" src="https://github.com/user-attachments/assets/0c365b9b-5217-4ce7-b283-2d4b86819417" height="500">
 
 * Select the options as displayed in the picture.
 * Now click on the **Configure...**-button right of the list of additional actions. This brings up the save action configuration.
 
-<img alt="SaveActionCodeOrganizing.png" src="https://github.com/user-attachments/assets/901ac983-6877-4abb-bd64-8c219b1d9e09" height="500">
+  <img alt="SaveActionCodeOrganizing.png" src="https://github.com/user-attachments/assets/901ac983-6877-4abb-bd64-8c219b1d9e09" height="500">
 
 * Select the tab **Code Organizing**.
 * Select the options as displayed in the picture.
 
-<img alt="SaveActionCodeStyle.png" src="https://github.com/user-attachments/assets/1a020732-2d28-4cb4-a8ba-4b2182c25080" height="500">
+  <img alt="SaveActionCodeStyle.png" src="https://github.com/user-attachments/assets/1a020732-2d28-4cb4-a8ba-4b2182c25080" height="500">
 
 * Select the tab **Code Style**.
 * Select the options as displayed in the picture.
 
-<img alt="SaveActionMemberAccesss.png" src="https://github.com/user-attachments/assets/f630d953-bf76-4728-8bb4-fa29defce604" height="500">
+  <img alt="SaveActionMemberAccesss.png" src="https://github.com/user-attachments/assets/f630d953-bf76-4728-8bb4-fa29defce604" height="500">
 
 * Select the tab **Member Accesss**.
 * Select the options as displayed in the picture.
 
-<img alt="SaveActionMissingCode.png" src="https://github.com/user-attachments/assets/79c41846-0a29-4611-bf90-49142cd60db6" height="500">
+  <img alt="SaveActionMissingCode.png" src="https://github.com/user-attachments/assets/79c41846-0a29-4611-bf90-49142cd60db6" height="500">
 
 * Select the tab **Missing Code**.
 * Select the options as displayed in the picture.
 
-<img alt="SaveActionUnnecessaryCode.png" src="https://github.com/user-attachments/assets/1632ac78-0c72-4fd2-82d2-b594f0822b96" height="500">
+  <img alt="SaveActionUnnecessaryCode.png" src="https://github.com/user-attachments/assets/1632ac78-0c72-4fd2-82d2-b594f0822b96" height="500">
 
 * Select the tab **Unnecessary Code**.
 * Select the options as displayed in the picture.
