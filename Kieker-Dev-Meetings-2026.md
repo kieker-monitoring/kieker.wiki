@@ -7,6 +7,7 @@
   - Instrument c function calls to Python code (Reiner)
 - Monitoring Big applications with Kieker
   - Instrument part of the application and see the result
+- Retrieving metrics (DAR, MVIS)
 
 # 2026-01-26
 - Energy measurement with MooBench (Shinhyung)
