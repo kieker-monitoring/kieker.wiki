@@ -3,7 +3,10 @@
   - CI/CD result page on kieker-monitoring.net (Shinhyung)
   - Pull request (server url change)
 - Kieker 2.0.3 release process: signing, OSSRH (Shinhyung)
-- 
+- Kieker-4-Python
+  - Instrument c function calls to Python code (Reiner)
+- Monitoring Big applications with Kieker
+  - Instrument part of the application and see the result
 
 # 2026-01-26
 - Energy measurement with MooBench (Shinhyung)
