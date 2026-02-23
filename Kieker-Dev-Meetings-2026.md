@@ -1,5 +1,7 @@
 # 2026-02-23
-- MooBench CI/CD result page on kieker-monitoring.net (Shinhyung)
+- MooBench
+  - CI/CD result page on kieker-monitoring.net (Shinhyung)
+  - Pull request (server url change)
 - Kieker 2.0.3 release process: signing, OSSRH (Shinhyung)
 - 
 
