@@ -1,5 +1,7 @@
 # 2026-02-23
-- TBD
+- MooBench CI/CD result page on kieker-monitoring.net (Shinhyung)
+- Kieker 2.0.3 release process: signing, OSSRH (Shinhyung)
+- 
 
 # 2026-01-26
 - Energy measurement with MooBench (Shinhyung)
