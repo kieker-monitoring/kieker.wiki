@@ -1,3 +1,6 @@
+# 2026-03-09
+- Java 21 support
+
 # 2026-02-23
 - MooBench
   - CI/CD result page on kieker-monitoring.net (Shinhyung)
