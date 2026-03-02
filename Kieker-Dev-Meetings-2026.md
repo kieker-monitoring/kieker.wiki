@@ -1,5 +1,5 @@
 # 2026-03-09
-- Java 21 support
+- Use temurin21 ([PR-3059](https://github.com/kieker-monitoring/kieker/pull/3059) requires Java21 binary)
 
 # 2026-02-23
 - MooBench
