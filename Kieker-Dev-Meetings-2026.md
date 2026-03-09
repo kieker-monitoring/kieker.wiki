@@ -3,6 +3,7 @@
 - Kieker 2.0.3 release process (Shinhyung)
 - opencode.de via FDM.SH
   - `/FDM.SH/Kiel_University/...`
+- Scalability of otel-transformer (Write an issue)
 
 # 2026-02-23
 - MooBench
