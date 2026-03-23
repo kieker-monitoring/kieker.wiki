@@ -1,3 +1,19 @@
+# 2026-03-23
+- Trace Analysis development help (Yorrick, Reiner)
+- opencode.de via FDM.SH
+  - `/FDM.SH/Kiel_University/...`
+  - `/FDM.SH/Kiel_University/kieker-monitoring/kieker`
+- Collective ownership
+  - Kieker project. No refactoring necessary.
+- Dependabot
+  - (o) gradle.properties.. VERION string variables
+  - (x) build.gradle .. magic numbers
+- Kieker 2.0.3 fix ..
+- Kieker-4-python fix
+- MooBench paper (RSECon'26/JOSS)
+- kieker-source-instrumentation
+  - kieker-source-instrumentation-dagere
+
 # 2026-03-09
 - Use temurin21 ([PR-3059](https://github.com/kieker-monitoring/kieker/pull/3059) requires Java21 binary)
 - Kieker 2.0.3 release process (Shinhyung)
