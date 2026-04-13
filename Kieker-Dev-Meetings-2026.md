@@ -1,3 +1,8 @@
+# 2026-04-13
+- Trace Analysis (Yorrick)
+- Kieker 2.0.3 (Shinhyung)
+- [GH-13-GetOERFromProto](https://github.com/kieker-monitoring/kieker/pull/2965): style check
+
 # 2026-03-23
 - Trace Analysis development help (Yorrick, Reiner)
 - opencode.de via FDM.SH
