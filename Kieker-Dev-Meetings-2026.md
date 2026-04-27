@@ -17,7 +17,7 @@
 - Collective ownership
   - Kieker project. No refactoring necessary.
 - Dependabot
-  - (o) gradle.properties.. VERION string variables
+  - (o) gradle.properties.. VERSION string variables
   - (x) build.gradle .. magic numbers
 - Kieker 2.0.3 fix ..
 - Kieker-4-python fix
