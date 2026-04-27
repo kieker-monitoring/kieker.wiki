@@ -1,3 +1,6 @@
+# 2026-04-27
+- Kieker 2.0.3
+  - See and review #3089
 # 2026-04-13
 - Trace Analysis (Yorrick)
 - Kieker 2.0.3 (Shinhyung)
