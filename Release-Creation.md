@@ -26,14 +26,14 @@ Check if the generated unit tests are available for all records of previous rele
 * Set the final release version number
    * In the gradle.properties file: `kiekerVersion = $VERSION`
    * In `bin/dev/assemble-tools.sh` (and the other shell files in the same folder)
-* Manually modify the following files: CITATION.cff, codemeta.json
+* Manually modify the following files: `CITATION.cff`, `codemeta.json`
 * Modify the `documentation/quick-start-guide.rst` file: Update the version number
 * Update the copyright year tags in the source files by
-   * Adjusting the year in the `updateLicenseHeaderYear` task
+   * Adjusting the year in the `updateLicenseHeaderYear` task in `build.gradle`
    * `./gradlew updateLicenseHeaderYear`
 * Commit and push the changes to have a first step in case you want to go back to a prior state
 * Update the history file
-  * Create a temporary tag and push it (`git tag XXX && git push origin tag XXX)
+  * Create a temporary tag and push it (`git tag XXX && git push origin tag XXX`)
   * Draft a release on GitHub, auto-generate release-notes, edit the `HISTORY` file and commit
   * Delete the release and the tag (this was just to get the release notes, since manual creation is time-consuming)
 * Execute a build to update version strings etc.: `./gradlew clean distribute -x check -x test`
