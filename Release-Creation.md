@@ -43,12 +43,16 @@ Check if the generated unit tests are available for all records of previous rele
 
 ## 3. Download all release files
 
-    Save the files downloaded from the Jenkins job. An all-in-one zip can be obtained from https://build.se.informatik.uni-kiel.de/jenkins/job/kieker-monitoring/job/kieker/job/<version>/lastSuccessfulBuild/artifact/*zip*/archive.zip
-    Copy HISTORY to root dir as README unzip kieker-1.11-binaries.zip && cp kieker-*/HISTORY README && rm -rf kieker-1.11/
-    Compute MD5 sums for all files
-        Linux: md5sum * > md5sums.txt
-        Mac md5 * > md5sums.txt
-    Compare MD5 sums with the files on Jenkins!
+* Save the files downloaded from the Jenkins job.
+* An all-in-one zip can be obtained from https://build.se.informatik.uni-kiel.de/jenkins/job/kieker-monitoring/job/kieker/job/<version>/lastSuccessfulBuild/artifact/*zip*/archive.zip
+* Copy HISTORY to root dir as README
+```bash
+unzip kieker-1.11-binaries.zip && cp kieker-*/HISTORY README && rm -rf kieker-1.11/
+```
+* Compute MD5 sums for all files
+  * Linux: `md5sum * > md5sums.txt`
+  * Mac: `md5 * > md5sums.txt`
+* Compare MD5 sums with the files on Jenkins!
 
 ## 4. Publish release files on GitHub
 
