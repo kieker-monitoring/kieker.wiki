@@ -98,8 +98,8 @@ unzip kieker-1.11-binaries.zip && cp kieker-*/HISTORY README && rm -rf kieker-1.
 - Execute `./gradlew clean build -x check -x test` to update version strings
 - Update version number in the Eclipse settings (@since tag) `.settings/org.eclipse.jdt.ui.prefs`
 - Commit the changes and push
-- `git commit -am "merging release branch back to main"`
-- `git push origin $VERSION-back-to-main`
+  - `git commit -am "merging release branch back to main"`
+  - `git push origin $VERSION-back-to-main`
 - Create a pull request on GitHub to the `main` branch
 - Wait for the checks of the pull request to be successful
 - Delete local and remote branch $VERSION 
