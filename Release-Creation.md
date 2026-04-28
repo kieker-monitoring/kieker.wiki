@@ -77,15 +77,15 @@ unzip kieker-1.11-binaries.zip && cp kieker-*/HISTORY README && rm -rf kieker-1.
    - Create post on Twittter
    - Create post in group: https://www.linkedin.com/groups/14556180/
    - Create news post on  Kieker web site. Template:
-
+```
     Title: Kieker <VERSION> released
-    Body:  
+    Body:
     On October 1, 2015, we released version 1.12 of our Kieker framework for application performance monitoring and dynamic software analysis. As usual, the release is available for download at http://kieker-monitoring.net/download/.
 
     PASTE HISTORY FILE
 
     For details and download see http://kieker-monitoring.net/
-
+```
     Send mail to users and develops list (template above)
 
     Send release to SPEC RG release manager for publication at  http://research.spec.org/tools.html
