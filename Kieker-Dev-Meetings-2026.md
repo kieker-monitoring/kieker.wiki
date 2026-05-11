@@ -1,3 +1,6 @@
+# 2026-05-11
+- K
+
 # 2026-04-27
 - Kieker 2.0.3
   - See and review [Alternative approach to make dummy asc files](https://github.com/kieker-monitoring/kieker/pull/3089)
