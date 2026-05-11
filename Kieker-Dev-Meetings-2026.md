@@ -1,6 +1,13 @@
 # 2026-05-11
 - C++/native application monitoring: use netcat as a TCP endpoint
 - TBD
+- Getting real-time metrics from Kieker traces
+  - https://opentelemetry.io/docs/collector
+  - [otel exporter] -> [otel collector] <- [Prometheus]
+- More Kieker Monitoring Writers (in the future)
+  - FileBinaryWriter vs. TCPBinaryWriter (vs. OtelCollectorWriter): Kieker Traces
+    - We currently have this approach: BinaryFile -> otel-transformer
+  
 
 # 2026-04-27
 - Kieker 2.0.3
