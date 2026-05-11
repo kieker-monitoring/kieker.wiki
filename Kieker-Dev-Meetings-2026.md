@@ -11,6 +11,7 @@
 - Internship student
   - Energy measurement using Kieker Sampler Interface (use JoularJX)
   - Initiate the Kieker Sampler documentation
+- Kieker-Python debugging (Shinhyung, Reiner)
 
 # 2026-04-27
 - Kieker 2.0.3
