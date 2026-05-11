@@ -4,6 +4,7 @@
 - Getting real-time metrics from Kieker traces
   - https://opentelemetry.io/docs/collector
   - [otel exporter] -> [otel collector] <- [Prometheus]
+  - Otel collector has [Prometheus receiver](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/v0.151.0/receiver/prometheusreceiver)
 - More Kieker Monitoring Writers (in the future)
   - FileBinaryWriter vs. TCPBinaryWriter (vs. OtelCollectorWriter): Kieker Traces
     - We currently have this approach: BinaryFile -> otel-transformer
