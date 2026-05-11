@@ -8,7 +8,9 @@
 - More Kieker Monitoring Writers (in the future)
   - FileBinaryWriter vs. TCPBinaryWriter (vs. OtelCollectorWriter): Kieker Traces
     - We currently have this approach: BinaryFile -> otel-transformer
-  
+- Internship student
+  - Energy measurement using Kieker Sampler Interface (use JoularJX)
+  - Initiate the Kieker Sampler documentation
 
 # 2026-04-27
 - Kieker 2.0.3
