@@ -6,7 +6,9 @@
 - Kieker 2.0.3
   - See and review [Alternative approach to make dummy asc files](https://github.com/kieker-monitoring/kieker/pull/3089)
 - SSP publications
-  - what to do from each of us
+  - time measurement pattern: David
+  - Kieker-python/otel-python: Shinhyung (1 or 2 papers, or separate it with David)
+  - JPMS-based remodularization of Kieker: Marcel
 # 2026-04-13
 - Trace Analysis (Yorrick)
 - Kieker 2.0.3 (Shinhyung)
