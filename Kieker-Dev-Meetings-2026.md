@@ -1,3 +1,9 @@
+# 2026-05-26
+- Possible topics for the research project student (CAU)
+  - Extending TeaStore (use K6, add more business scenario)
+  - Monitoring the open-source [metafresh](https://github.com/metasfresh/metasfresh) ERP system
+- Kieker-APR
+  - vllm, llama 3
 # 2026-05-11
 - C++/native application monitoring: use netcat as a TCP endpoint
 - TBD
