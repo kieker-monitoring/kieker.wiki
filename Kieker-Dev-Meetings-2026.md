@@ -1,6 +1,7 @@
 # 2026-06-15
 - SSP26 manuscripts
 - Pull requests
+  - PlantUML pipeline for Trace-Analysis
 - opencode.de mirroring
   - we gained maintainership for the OpenCode project on https://gitlab.opencode.de/sh/fdm-sh/kieker-monitoring
   - later I will request to move the project as https://gitlab.opencode.de/sh/Kiel_University/kieker-monitoring
