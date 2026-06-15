@@ -4,7 +4,7 @@
 - Pull requests
   - PlantUML pipeline for Trace-Analysis
 - opencode.de mirroring
-  - we gained maintainership for the OpenCode project on https://gitlab.opencode.de/sh/fdm-sh/kieker-monitoring
+  - Gained maintainership for the OpenCode project on https://gitlab.opencode.de/sh/fdm-sh/kieker-monitoring
   - later I will request to move the project as https://gitlab.opencode.de/sh/Kiel_University/kieker-monitoring
 # 2026-05-26
 - Possible topics for the research project student (CAU)
