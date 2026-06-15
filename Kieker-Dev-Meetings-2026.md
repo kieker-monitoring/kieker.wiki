@@ -1,4 +1,5 @@
 # 2026-06-15
+- MooBench tool paper for [RSECon26](https://rsecon26.society-rse.org/)
 - SSP26 manuscripts
 - Pull requests
   - PlantUML pipeline for Trace-Analysis
