@@ -1,6 +1,9 @@
 # 2026-06-15
 - MooBench tool paper for [RSECon26](https://rsecon26.society-rse.org/)
 - SSP26 manuscripts
+  - Kieker-python fix
+  - Marcel's ReNew Tool paper
+  - Yorrick's extension paper
 - Pull requests
   - PlantUML pipeline for Trace-Analysis
 - opencode.de mirroring
