@@ -5,6 +5,7 @@
 - reworking src-gen in analysis
   - http://graphml.graphdrawing.org/specification.html
   - https://stackoverflow.com/questions/71242720/how-to-run-jaxb-xjc-task-with-gradle
+- non-determinism on the new TeeTime-based TraceAnalysis. See [GH-38]()
 
 # 2026-06-15
 - MooBench tool paper for [RSECon26](https://rsecon26.society-rse.org/)
