@@ -2,6 +2,9 @@
 - PR fix: PlantUML pipeline for Trace-Analysis
 - Possible thesis for next semester
 - src-gen in the [`src-gen/kieker/model`](https://github.com/kieker-monitoring/kieker/tree/main/model/src-gen/kieker/model) directory
+- reworking src-gen in analysis
+  - http://graphml.graphdrawing.org/specification.html
+  - https://stackoverflow.com/questions/71242720/how-to-run-jaxb-xjc-task-with-gradle
 
 # 2026-06-15
 - MooBench tool paper for [RSECon26](https://rsecon26.society-rse.org/)
