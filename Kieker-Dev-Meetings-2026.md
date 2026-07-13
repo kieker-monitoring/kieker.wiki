@@ -3,6 +3,9 @@
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
 - Using Kieker in SH
 - Examples (Graphoppper, TeaStore) for JoularJX Sampler
+- SSP'26
+  - SH: Time Measurement Pattern, Kieker-for-Python
+  - DGR: Kieker4APR
 
 # 2026-06-26
 - PR fix: PlantUML pipeline for Trace-Analysis
