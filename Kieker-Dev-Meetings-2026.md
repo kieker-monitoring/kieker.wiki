@@ -5,7 +5,7 @@
 - Examples (Graphoppper, TeaStore) for JoularJX Sampler
 - SSP'26
   - SH: Time Measurement Pattern, Kieker-for-Python
-  - DGR: Kieker4APR, recurse of self-improvement, SAR tool
+  - DGR: Kieker4APR, recurse of self-improvement, (RJ: dataflow from SAR tool)
   - Marcel: Comparison of non- and moduled Kieker, non-determinism in TeeTime (debugging now)
 
 # 2026-06-26
