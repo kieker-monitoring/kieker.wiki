@@ -6,6 +6,7 @@
 - SSP'26
   - SH: Time Measurement Pattern, Kieker-for-Python
   - DGR: Kieker4APR, recurse of self-improvement
+  - Marcel: Comparison of non- and moduled Kieker, non-determinism in TeeTime (debugging now)
 
 # 2026-06-26
 - PR fix: PlantUML pipeline for Trace-Analysis
