@@ -1,6 +1,8 @@
 # 2026-07-13
 - Unit test
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
+- Using Kieker in SH
+- Examples (Graphoppper, TeaStore) for JoularJX Sampler
 
 # 2026-06-26
 - PR fix: PlantUML pipeline for Trace-Analysis
