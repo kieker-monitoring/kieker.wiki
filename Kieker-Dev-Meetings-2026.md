@@ -4,6 +4,9 @@
 - Using Kieker in SH
   - Setting up monitoring/logging (OpenTelemetry data) next week another meeting
   - Grafana, Prometheus, ElasticSearch
+- SSP'26
+  - Marcel: Comparison of non- and moduled Kieker
+    - See asynchronous (TCP) writer
 # 2026-07-13
 - Unit test
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
