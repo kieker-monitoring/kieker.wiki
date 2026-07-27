@@ -5,6 +5,7 @@
   - Setting up monitoring/logging (OpenTelemetry data) next week another meeting
   - Grafana, Prometheus, ElasticSearch
   - Will do architecture modeling of entire applications in the data center
+- SYA will do a trial run of MooBench tool paper for RSECon'26
 - SSP'26
   - Marcel: Comparison of non- and moduled Kieker
     - See asynchronous (TCP) writer
@@ -15,7 +16,6 @@
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
 - Using Kieker in SH
 - Examples (Graphoppper, TeaStore) for JoularJX Sampler
-- SYA will do a trial run of MooBench tool paper for RSECon'26
 - SSP'26
   - SYA: Time Measurement Pattern, Kieker-for-Python
   - DGR: Kieker4APR, recurse of self-improvement, (RJ: dataflow from SAR tool)
