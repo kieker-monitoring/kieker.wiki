@@ -1,5 +1,6 @@
 # 2026-07-27
 - Unit test (GH-28): planned to be delivered until next Kieker meeting
+  - Changes in the syntax (`@startuml`, `@startdot`)
 # 2026-07-13
 - Unit test
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
