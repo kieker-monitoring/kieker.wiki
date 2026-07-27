@@ -5,12 +5,13 @@
   - Setting up monitoring/logging (OpenTelemetry data) next week another meeting
   - Grafana, Prometheus, ElasticSearch
   - Will do architecture modeling of entire applications in the data center
-- SYA will do a trial run of MooBench tool paper for RSECon'26
 - SSP'26
+  - SYA: Kieker-4-Python: compile vs. non-compile
   - Marcel: Comparison of non- and moduled Kieker
     - See asynchronous (TCP) writer
     - measuring Kieker w/ Kieker could be a hassle
     - could use [async_profiler](https://github.com/async-profiler/async-profiler) instead
+- SYA will do a trial run of MooBench tool paper for RSECon'26
 # 2026-07-13
 - Unit test
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
