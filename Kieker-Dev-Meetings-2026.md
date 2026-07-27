@@ -1,6 +1,8 @@
 # 2026-07-27
 - Unit test (GH-28): planned to be delivered until next Kieker meeting
   - Changes in the syntax (`@startuml`, `@startdot`)
+- Using Kieker in SH
+  - Setting up monitoring/logging (OpenTelemetry data) next week another meeting
 # 2026-07-13
 - Unit test
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
