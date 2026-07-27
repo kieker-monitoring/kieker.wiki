@@ -8,6 +8,7 @@
   - Marcel: Comparison of non- and moduled Kieker
     - See asynchronous (TCP) writer
     - measuring Kieker w/ Kieker could be a hassle
+    - could use async_profiler instead
 # 2026-07-13
 - Unit test
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
