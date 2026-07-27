@@ -4,6 +4,7 @@
 - Using Kieker in SH
   - Setting up monitoring/logging (OpenTelemetry data) next week another meeting
   - Grafana, Prometheus, ElasticSearch
+  - Will do architecture modeling of entire applications in the data center
 - SSP'26
   - Marcel: Comparison of non- and moduled Kieker
     - See asynchronous (TCP) writer
@@ -14,8 +15,9 @@
   - GH-28: DiagramDescription, getImageData, get warnings, errors, root cause.
 - Using Kieker in SH
 - Examples (Graphoppper, TeaStore) for JoularJX Sampler
+- SYA will do a trial run of MooBench tool paper for RSECon'26
 - SSP'26
-  - SH: Time Measurement Pattern, Kieker-for-Python
+  - SYA: Time Measurement Pattern, Kieker-for-Python
   - DGR: Kieker4APR, recurse of self-improvement, (RJ: dataflow from SAR tool)
   - Marcel: Comparison of non- and moduled Kieker, non-determinism in TeeTime (debugging now)
 
