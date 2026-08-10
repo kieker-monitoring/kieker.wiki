@@ -1,3 +1,6 @@
+# 2026-08-10
+- mha) Upgrading Kieker gradle to 8.14.5
+
 # 2026-07-27
 - Unit test (GH-28): planned to be delivered until next Kieker meeting
   - Changes in the syntax (`@startuml`, `@startdot`)
