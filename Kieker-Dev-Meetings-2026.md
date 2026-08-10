@@ -1,5 +1,9 @@
 # 2026-08-10
 - mha) Upgrading Kieker gradle to 8.14.5
+  Adapting JPMS to Kieker: bug occurs and we may try reporting to the PlantUML Issues board
+  See: https://plantuml.com/en/stdlib and https://github.com/plantuml/plantuml/issues/1446
+  Also, there might be complication with Apache Batik, Apache FOP
+- yjo) Test plantuml-mit-light
 
 # 2026-07-27
 - Unit test (GH-28): planned to be delivered until next Kieker meeting
