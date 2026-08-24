@@ -1,6 +1,7 @@
 # 2026-08-24
 - Mohamed Khaled - Working on Energy Consumption Sampler
-  - IRL related questions 
+  - IRL related questions
+  - Create an issue
 - yjo: Overview the current implementation status of unit tests for the new PlnatUML pipeline (GH-28)
 - yjo: Two modes in py4j-kieker
   - client mode: works exactly the same as
