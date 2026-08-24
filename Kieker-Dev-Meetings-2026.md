@@ -1,7 +1,8 @@
 # 2026-08-24
 - Mohamed Khaled - Working on Energy Consumption Sampler
   - IRL related questions 
-- yjo: Unit test (GH-28)
+- yjo: Overview the current implementation status of unit tests for the new PlnatUML pipeline (GH-28)
+- Jenkins build errors caused by nondeterminism?
 
 # 2026-08-10
 - mha) Upgrading Kieker gradle to 8.14.5
