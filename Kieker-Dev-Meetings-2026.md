@@ -4,7 +4,7 @@
   - Create an issue
 - yjo: Overview the current implementation status of unit tests for the new PlnatUML pipeline (GH-28)
 - yjo: Two modes in py4j-kieker
-  - client mode: works exactly the same as
+  - client mode: works exactly the same as java tools apps
 - Jenkins build errors caused by nondeterminism?
 
 # 2026-08-10
