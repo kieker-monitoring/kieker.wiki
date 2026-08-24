@@ -1,6 +1,8 @@
 # 2026-08-24
 - Mohamed Khaled - Working on Energy Consumption Sampler
   - IRL related questions 
+- yjo: Unit test (GH-28)
+
 # 2026-08-10
 - mha) Upgrading Kieker gradle to 8.14.5
   Adapting JPMS to Kieker: bug occurs and we may try reporting to the PlantUML Issues board
