@@ -1,3 +1,7 @@
+# 2026-09-15
+- yjo: unit-test implementation is almost done. JUnit version issues remain.
+- sya: I'm seeing more frequent Jenkins build errors
+
 # 2026-08-24
 - Mohamed Khaled - Working on Energy Consumption Sampler
   - IRL related questions
