@@ -1,6 +1,8 @@
 # 2026-09-15
 - yjo: unit-test implementation is almost done. JUnit version issues remain.
+  - look at [`hamcrest`](https://github.com/hamcrest)
 - sya: I'm seeing more frequent Jenkins build errors
+- dre: significant differences between non-instrumentation of Kieker-python and OpenTelemetry-python
 
 # 2026-08-24
 - Mohamed Khaled - Working on Energy Consumption Sampler
