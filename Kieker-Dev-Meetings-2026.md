@@ -1,6 +1,7 @@
 # 2026-09-15
 - yjo: unit-test implementation is almost done. JUnit version issues remain.
   - look at [`hamcrest`](https://github.com/hamcrest)
+  - Rule for parameterize
 - sya: I'm seeing more frequent Jenkins build errors
 - dre: significant differences between non-instrumentation of Kieker-python and OpenTelemetry-python
 
