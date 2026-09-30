@@ -1,3 +1,7 @@
+# 2026-10-05
+- Agenda for in-person Kieker Devs Meeting (Nov 9 or Nov 12)
+  - non-deterministic errors from Kieker CI build
+  - ..
 # 2026-09-15
 - yjo: unit-test implementation is almost done. JUnit version issues remain.
   - look at [`hamcrest`](https://github.com/hamcrest)
