@@ -7,9 +7,9 @@
   - Probably we missed selecting features (on the
   - Kieker Project -> Eclipse -> Preferences -> Target Output configuration: select different attributes
   - change author, version
-  - opendesk as a complex Enterprise Java software
-    - Documentation https://docs.opendesk.eu/operations/getting-started/
-    - Repo https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk
+- dre: opendesk as a complex Enterprise Java software (rju)
+  - Documentation https://docs.opendesk.eu/operations/getting-started/
+  - Repo https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk
 # 2026-09-15
 - yjo: unit-test implementation is almost done. JUnit version issues remain.
   - look at [`hamcrest`](https://github.com/hamcrest)
