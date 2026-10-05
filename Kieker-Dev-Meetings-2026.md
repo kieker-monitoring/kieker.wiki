@@ -6,6 +6,7 @@
 - rju: how to fix irl issues
   - Probably we missed selecting features (on the
   - Kieker Project -> Eclipse -> Preferences -> Target Output configuration: select different attributes
+  - change author, version
 # 2026-09-15
 - yjo: unit-test implementation is almost done. JUnit version issues remain.
   - look at [`hamcrest`](https://github.com/hamcrest)
