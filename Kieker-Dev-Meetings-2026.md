@@ -3,7 +3,7 @@
 - mka
   - irl release is old (Kieker 1.10)
   - Eclipse 22 has the correct dependency (xtend version)
-  - change version string from the UI (Setting menu) doesn't update the value
+  - Change version string from the UI (Setting menu) doesn't update the value
 
 # 2026-10-05
 - Agenda for in-person Kieker Devs Meeting (Nov 9 or Nov 12)
