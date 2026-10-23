@@ -4,6 +4,8 @@
   - irl release is old (Kieker 1.10)
   - Eclipse 22 has the correct dependency (xtend version)
   - Change version string from the UI (Setting menu) doesn't update the value
+  - Bachelor Thesis
+    - Using MooBench for energy consumption benchmarking
 
 # 2026-10-05
 - Agenda for in-person Kieker Devs Meeting (Nov 9 or Nov 12)
