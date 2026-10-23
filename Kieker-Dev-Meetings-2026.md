@@ -6,6 +6,7 @@
   - Change version string from the UI (Setting menu) doesn't update the value
   - Bachelor Thesis
     - Using MooBench for energy consumption benchmarking
+    - Frameworks to try: Kieker-java and OpenTelemetry-java
 
 # 2026-10-05
 - Agenda for in-person Kieker Devs Meeting (Nov 9 or Nov 12)
