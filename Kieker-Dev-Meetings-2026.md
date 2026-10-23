@@ -1,3 +1,6 @@
+# 2026-10-23
+- Agenda for the in-person Kieker Devs Meeting (Würzburg, Nov 9, 2026 10AM)
+
 # 2026-10-05
 - Agenda for in-person Kieker Devs Meeting (Nov 9 or Nov 12)
   - non-deterministic errors from Kieker CI build
