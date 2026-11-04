@@ -44,7 +44,7 @@ Check if the generated unit tests are available for all records of previous rele
 ## 3. Download all release files
 
 * Save the files downloaded from the Jenkins job.
-* An all-in-one zip can be obtained from https://build.se.informatik.uni-kiel.de/jenkins/job/kieker-monitoring/job/kieker/job/<version>/lastSuccessfulBuild/artifact/*zip*/archive.zip
+* An all-in-one zip can be obtained from `https://build.se.informatik.uni-kiel.de/job/kieker-dev/job/<version>-RC/lastSuccessfulBuild/artifact/*zip*/archive.zip`
 * Copy HISTORY to root dir as README
 ```bash
 unzip kieker-1.11-binaries.zip && cp kieker-*/HISTORY README && rm -rf kieker-1.11/
@@ -64,7 +64,7 @@ unzip kieker-1.11-binaries.zip && cp kieker-*/HISTORY README && rm -rf kieker-1.
 ## 5. Upload to Maven repository
 
 - The artifacts should be uploaded to Sonatype in the staging area (check whether the last Jenkins job was successful)
-- Login to https://oss.sonatype.org/index.html#stagingRepositories (with  Sonatype JIRA credentials)
+- Login to [Maven Central](https://central.sonatype.com/) (with  Sonatype JIRA credentials)
 - Go to the staging repositories and check whether everything is alright (the process can still be stopped here; if you release it, that irreversible)
 - Close the repository, wait for a few minutes, and afterwards release the repository
 
