@@ -8,6 +8,7 @@
   - 2.0.4 back to main (sya, dgr)
   - binary size (rju)
     - [GH-47](https://github.com/kieker-monitoring/kieker/pull/3156)
+    - Let's also remove all occurrences of the PlantUML dependency where it's not used
 - Python instrumentation (nka, sya)
   - 14.12. 14:15 -- 15:45 Guest Lecture (infSEPVS-01a)
   - 16.12. 12:15 -- 13:45 Kieker Hackathon (Übung zu infSEPVS-01a)
