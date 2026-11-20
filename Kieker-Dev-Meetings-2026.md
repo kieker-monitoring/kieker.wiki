@@ -1,8 +1,9 @@
 # 2026-11-20
 - New people: nka, mha
 - New time slot required
-- OpenTelemetry Update (mha)
+- OpenTelemetry Update (mha, rju)
   - [GH-52](https://github.com/kieker-monitoring/kieker/pull/3163)
+  - Another PR from rju is also in preparation
 - Kieker 2.0.4
   - 2.0.4 back to main (sya, dgr)
   - binary size (rju)
