@@ -13,6 +13,7 @@
   - 14.12. 14:15 -- 15:45 Guest Lecture (infSEPVS-01a)
   - 16.12. 12:15 -- 13:45 Kieker Hackathon (Übung zu infSEPVS-01a)
   - Talk abstract submitted to deRSE'26
+  - Using IRL for Python record generation (rju, nka, sya)
 - [Gradle Update](https://github.com/kieker-monitoring/kieker/pull/3110)
   - Maybe a fix: https://stackoverflow.com/questions/56293162/build-gradle-is-not-part-of-the-build-defined-by-settings-file
 - Connecting to the Jenkins server from Uni-Hamburg VPN (mha, sya)
