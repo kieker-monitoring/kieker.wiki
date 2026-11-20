@@ -3,14 +3,14 @@
 - New time slot required
 - OpenTelemetry Update (mha)
   - [GH-52](https://github.com/kieker-monitoring/kieker/pull/3163)
+- Kieker 2.0.4
+  - 2.0.4 back to main (sya, dgr)
+  - binary size (rju)
+    - [GH-47](https://github.com/kieker-monitoring/kieker/pull/3156)
 - Python instrumentation (nka, sya)
   - 14.12. 14:15 -- 15:45 Guest Lecture (infSEPVS-01a)
   - 16.12. 12:15 -- 13:45 Kieker Hackathon (Übung zu infSEPVS-01a)
   - Talk abstract submitted to deRSE'26
-- Kieker 2.0.4
-  - 2.0.4 back to main (sya, dgr)
-  - binary size (rju)
-  - 
 
 # 2026-10-23
 - Agenda for the in-person Kieker Devs Meeting (Würzburg, Nov 9, 2026 10AM)
