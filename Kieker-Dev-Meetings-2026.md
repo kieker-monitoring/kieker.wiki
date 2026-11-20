@@ -17,6 +17,7 @@
   - Maybe a fix: https://stackoverflow.com/questions/56293162/build-gradle-is-not-part-of-the-build-defined-by-settings-file
 - Connecting to the Jenkins server from Uni-Hamburg VPN (mha, sya)
   - Checking on Monday Nov 23
+- Trace backend: clickhouse
 
 # 2026-10-23
 - Agenda for the in-person Kieker Devs Meeting (Würzburg, Nov 9, 2026 10AM)
