@@ -11,6 +11,7 @@
   - 14.12. 14:15 -- 15:45 Guest Lecture (infSEPVS-01a)
   - 16.12. 12:15 -- 13:45 Kieker Hackathon (Übung zu infSEPVS-01a)
   - Talk abstract submitted to deRSE'26
+- [Gradle Update](https://github.com/kieker-monitoring/kieker/pull/3110)
 
 # 2026-10-23
 - Agenda for the in-person Kieker Devs Meeting (Würzburg, Nov 9, 2026 10AM)
