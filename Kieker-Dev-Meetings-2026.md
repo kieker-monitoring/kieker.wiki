@@ -8,6 +8,7 @@
   - 16.12. 12:15 -- 13:45 Kieker Hackathon (Übung zu infSEPVS-01a)
   - Talk abstract submitted to deRSE'26
 - Kieker 2.0.4
+  - 2.0.4 back to main (sya, dgr)
   - binary size (rju)
   - 
 
