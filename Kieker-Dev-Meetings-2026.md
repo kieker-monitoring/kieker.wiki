@@ -1,3 +1,7 @@
+# 2026-11-20
+- New people: nka, mha
+- New time slot required
+
 # 2026-10-23
 - Agenda for the in-person Kieker Devs Meeting (Würzburg, Nov 9, 2026 10AM)
 - mka
