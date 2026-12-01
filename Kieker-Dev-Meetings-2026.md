@@ -9,6 +9,7 @@
   - Guest lecture/hackathon/assignment (sya)
 - Gradle update complete :)
 - Uni-Hamburg VPN issue fixed :)
+- Next meeting on Friday 18.12. 15:00 h
 
 # 2026-11-20
 - New people: nka, mha
