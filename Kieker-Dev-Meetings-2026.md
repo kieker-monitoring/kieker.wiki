@@ -13,6 +13,7 @@
 - Energy Measurement
   - IPMI (Tenantos) vs. RAPL
   - TeaStore
+  - JoularCore vs. Kieker
 - Gradle update complete :)
 - Uni-Hamburg VPN issue fixed :)
 - Next meeting on Friday 18.12. 15:00 h
