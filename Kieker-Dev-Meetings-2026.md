@@ -1,3 +1,5 @@
+# 2026-12-01
+- 
 # 2026-11-20
 - New people: nka, mha
 - New time slot required
