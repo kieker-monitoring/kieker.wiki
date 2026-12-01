@@ -17,6 +17,7 @@
     - JoularCore vs. Kieker
   - MooBench
     - Different languages
+- EASE2027
 - Gradle update complete :)
 - Uni-Hamburg VPN issue fixed :)
 - Next meeting on Friday 18.12. 15:00 h
