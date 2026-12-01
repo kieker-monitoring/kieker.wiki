@@ -1,5 +1,6 @@
 # 2026-12-01
 - MooBench archive on Zenodo (mha, dgr)
+  - Using Zenodo as Apache replacement
 - MooBench CI/CD on Jenkins (sya)
   - https://github.com/kieker-monitoring/moobench/issues/86
 - MooBench on RISC-V (sya)
