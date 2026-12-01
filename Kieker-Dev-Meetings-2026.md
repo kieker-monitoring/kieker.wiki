@@ -1,5 +1,15 @@
 # 2026-12-01
-- 
+- MooBench CI/CD on Jenkins (sya)
+  - https://github.com/kieker-monitoring/moobench/issues/86
+- MooBench on RISC-V (sya)
+  - Most docker images do not provide `/risc64` images
+- Trace Analysis Error (nka, sya, dgr)
+  - [GH-54](https://github.com/kieker-monitoring/kieker/issues/3165)
+- Python instrumentation (nka, sya)
+  - Guest lecture/hackathon/assignment (sya)
+- Gradle update complete :)
+- Uni-Hamburg VPN issue fixed :)
+
 # 2026-11-20
 - New people: nka, mha
 - New time slot required
