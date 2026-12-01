@@ -10,7 +10,8 @@
 - Python instrumentation (nka, sya)
   - Guest lecture/hackathon/assignment (sya)
   - Daphne's replication package has issues when trying to run the Python example application.
-- 
+- Energy Measurement
+  - IPMI (Tenantos) vs. RAPL
 - Gradle update complete :)
 - Uni-Hamburg VPN issue fixed :)
 - Next meeting on Friday 18.12. 15:00 h
