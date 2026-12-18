@@ -4,6 +4,7 @@
 - dealing with loggingtimestamp: properly redesign it?
 - Python method signature is different from Java
   - Have a look at the dar tool and use it in trace analysis
+- Design discussion of incorporating Py4J-based Python-Java interface in AbstractService-AbstractLegacyTool hierarchy
 
 # 2026-12-01
 - MooBench archive on Zenodo (mha, dgr)
