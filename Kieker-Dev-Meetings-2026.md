@@ -1,7 +1,10 @@
 # 2026-12-18
-- Ongoing pull request with Skywalking
--
--
+- Ongoing pull request with Skywalking (check with David)
+- For those moobench framework dependencies without risc-v docker, consider non-docker-based approaches
+- dealing with loggingtimestamp: properly redesign it?
+- Python method signature is different from Java
+  - Have a look at the dar tool and use it in trace analysis
+
 # 2026-12-01
 - MooBench archive on Zenodo (mha, dgr)
   - Using Zenodo as Apache replacement
